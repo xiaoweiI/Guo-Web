@@ -172,7 +172,7 @@ document.addEventListener('DOMContentLoaded', function() {
             
             // Business projects
             "game_dramai_title": "Dramai.AI",
-            "game_dramai_desc": "Interactive Social AGI Playground - Building a Digital Civilization Sandbox for AI-Human Co-evolution with multi-agent storytelling.",
+            "game_dramai_desc": "Interactive live-stream AI drama: AI agents play out the story on stream and viewers join in through chat. I designed the agent narrative systems and made the AI comics and short dramas.",
             "game_got_title": "Game of Thrones: Winter is Coming",
             "game_got_desc": "Strategy MMO in the Game of Thrones universe. At NetEase Games I designed and tuned combat AI for NPCs and bots — decision-making logic, threat evaluation, and combat pacing across encounter types.",
             "game_petch_title": "Petch",
@@ -209,7 +209,7 @@ document.addEventListener('DOMContentLoaded', function() {
             "link_video": "Video",
             
             // Featured work descriptions
-            "featured_dramai_desc": "Interactive Social AGI Playground - Building a Digital Civilization Sandbox for AI-Human Co-evolution",
+            "featured_dramai_desc": "Interactive live-stream AI drama: AI agents play out the story on stream and viewers join in through chat. I designed the agent narrative systems and made the AI comics and short dramas.",
             "featured_got_desc": "Strategy MMO in the Game of Thrones universe — I designed and tuned combat AI for NPCs and bots at NetEase Games",
             "featured_petch_desc": "AI-powered pet social platform — I architect the MBTI personality systems and a roguelike social PvP mode",
             "featured_ai_adoption_desc": "An emotional journey exploring dystopian themes through AI-human relationships",
@@ -431,7 +431,7 @@ document.addEventListener('DOMContentLoaded', function() {
             
             // Business projects
             "game_dramai_title": "Dramai.AI",
-            "game_dramai_desc": "互动社交AGI游乐场 - 构建AI-人类共同进化的数字文明沙盒，具有多智能体叙事功能。",
+            "game_dramai_desc": "互动直播 AI 剧：AI 智能体在直播里演出故事，观众通过聊天参与。我设计智能体叙事系统，并制作 AI 漫画与 AI 短剧。",
             "game_got_title": "权力的游戏：凛冬将至",
             "game_got_desc": "权力的游戏宇宙中的策略 MMO。我在网易游戏负责设计并调校 NPC 与机器人战斗 AI——决策逻辑、威胁评估，以及多种遭遇战类型的战斗节奏。",
             "game_petch_title": "Petch",
@@ -468,7 +468,7 @@ document.addEventListener('DOMContentLoaded', function() {
             "link_video": "观看视频",
             
             // Featured work descriptions
-            "featured_dramai_desc": "互动社交AGI游乐场 - 构建AI-人类共同进化的数字文明沙盒",
+            "featured_dramai_desc": "互动直播 AI 剧：AI 智能体在直播里演出故事，观众通过聊天参与。我设计智能体叙事系统，并制作 AI 漫画与 AI 短剧。",
             "featured_got_desc": "权力的游戏宇宙中的策略 MMO——我在网易游戏设计并调校 NPC 与机器人战斗 AI",
             "featured_petch_desc": "AI 宠物社交平台——我负责 MBTI 性格系统与 roguelike 社交 PvP 模式的架构设计",
             "featured_ai_adoption_desc": "探索AI-人类关系中反乌托邦主题的情感之旅",

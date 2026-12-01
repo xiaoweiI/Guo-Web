@@ -733,11 +733,90 @@ document.addEventListener('DOMContentLoaded', function() {
                 zh: 'AI 游戏设计师 — Cuboid.AI'
             },
             category: {
-                en: 'AI Social Platform, Interactive Drama, Startup',
-                zh: 'AI社交平台，互动戏剧，创业公司'
+                en: 'Interactive Live-Stream Game, AI Comics & Short Drama, Startup',
+                zh: '互动直播游戏，AI 漫画与短剧，创业公司'
             },
             image: 'assets/img/dramai.jpg',
-            gallery: ['assets/img/dramai.jpg', 'assets/img/dramai-1.jpg', 'assets/img/dramai-2.jpg', 'assets/img/dramai-3.jpg', 'assets/img/dramai-4.jpg', 'assets/img/dramai-5.jpg', 'assets/img/dramai-6.jpg', 'assets/img/dramai-7.jpg'],
+            // Live stream view first, then the AI comic panels (Tariffs on Mars, then 100 Times in Love)
+            gallery: ['assets/img/dramai.jpg', 'assets/img/dramai-7.jpg', 'assets/img/dramai-1.jpg', 'assets/img/dramai-2.jpg', 'assets/img/dramai-3.jpg', 'assets/img/dramai-4.jpg', 'assets/img/dramai-5.jpg', 'assets/img/dramai-6.jpg'],
+            // Pixel TV: a scene is a short video (file, poster, duration, tool copied from the media
+            // manifest -- no runtime fetch) or a still image. One channel per show / group.
+            // The stats strip and the promo calendar are facts stated by the owner (not computed from the scenes shown here).
+            tv: {
+                win: 'dramai_tv.exe',
+                stats: [
+                    { value: '2', label: { en: 'SHOWS', zh: '档节目' } },
+                    { value: '120+', label: { en: 'AI IMAGES', zh: '张 AI 图片' } },
+                    { value: '120+', label: { en: 'AI VIDEOS', zh: '条 AI 视频' } },
+                    { value: '3/DAY', label: { en: 'PROMO VIDEOS, FOR A MONTH', zh: '条宣传视频／天 · 一个月' } }
+                ],
+                promo: { days: 30, perDay: 3, title: { en: '3 PROMO VIDEOS A DAY, FOR A MONTH', zh: '一个月，每天 3 条宣传视频' } },
+                kinds: {
+                    live: { en: 'Live stream', zh: '直播' },
+                    comic: { en: 'AI comic', zh: 'AI 漫画' },
+                    drama: { en: 'AI short drama', zh: 'AI 短剧' },
+                    reel: { en: 'Showreel', zh: '混剪' },
+                    promo: { en: 'Promo video', zh: '宣传视频' }
+                },
+                imageTools: ['Lovart', 'GPT'],
+                toolNames: { Keling: { en: 'Keling', zh: '可灵' }, Veo3: { en: 'Veo3', zh: 'Veo3' } },
+                channels: [
+                    {
+                        name: { en: 'The show', zh: '节目' },
+                        note: { en: 'A 30-second cut of the clips below, then the show\'s title screen and live view.', zh: '先是一条 30 秒混剪，然后是节目封面和直播画面。' },
+                        scenes: [
+                            { kind: 'reel', video: 'assets/video/dramai/reel.mp4', poster: 'assets/video/dramai/reel.jpg', duration: 31.93 },
+                            { kind: 'live', image: 'assets/img/dramai.jpg' },
+                            { kind: 'live', image: 'assets/img/dramai-7.jpg' }
+                        ]
+                    },
+                    {
+                        name: { en: 'Tariffs on Mars', zh: 'Tariffs on Mars' },
+                        genre: { en: 'Satire', zh: '讽刺剧' },
+                        scenes: [
+                            { kind: 'drama', video: 'assets/video/dramai/mars-01.mp4', poster: 'assets/video/dramai/mars-01.jpg', duration: 5.1, tool: 'Keling' },
+                            { kind: 'drama', video: 'assets/video/dramai/mars-02.mp4', poster: 'assets/video/dramai/mars-02.jpg', duration: 5.1, tool: 'Keling' },
+                            { kind: 'drama', video: 'assets/video/dramai/mars-03.mp4', poster: 'assets/video/dramai/mars-03.jpg', duration: 5.1, tool: 'Keling' },
+                            { kind: 'drama', video: 'assets/video/dramai/mars-04.mp4', poster: 'assets/video/dramai/mars-04.jpg', duration: 5.1, tool: 'Keling' },
+                            { kind: 'drama', video: 'assets/video/dramai/mars-05.mp4', poster: 'assets/video/dramai/mars-05.jpg', duration: 5.1, tool: 'Keling' },
+                            { kind: 'drama', video: 'assets/video/dramai/mars-06.mp4', poster: 'assets/video/dramai/mars-06.jpg', duration: 5.1, tool: 'Keling' },
+                            { kind: 'comic', image: 'assets/img/dramai-1.jpg' },
+                            { kind: 'comic', image: 'assets/img/dramai-2.jpg' },
+                            { kind: 'comic', image: 'assets/img/dramai-3.jpg' }
+                        ]
+                    },
+                    {
+                        name: { en: '100 Times in Love', zh: '100 Times in Love' },
+                        genre: { en: 'Romance', zh: '恋爱剧' },
+                        scenes: [
+                            { kind: 'drama', video: 'assets/video/dramai/love-01.mp4', poster: 'assets/video/dramai/love-01.jpg', duration: 13.03, tool: 'Keling' },
+                            { kind: 'drama', video: 'assets/video/dramai/love-02.mp4', poster: 'assets/video/dramai/love-02.jpg', duration: 16.9, tool: 'Keling' },
+                            { kind: 'drama', video: 'assets/video/dramai/love-03.mp4', poster: 'assets/video/dramai/love-03.jpg', duration: 10.22, tool: 'Keling' },
+                            { kind: 'drama', video: 'assets/video/dramai/love-04.mp4', poster: 'assets/video/dramai/love-04.jpg', duration: 8.61, tool: 'Keling' },
+                            { kind: 'drama', video: 'assets/video/dramai/love-05.mp4', poster: 'assets/video/dramai/love-05.jpg', duration: 13.49, tool: 'Keling' },
+                            { kind: 'drama', video: 'assets/video/dramai/love-06.mp4', poster: 'assets/video/dramai/love-06.jpg', duration: 5.3, tool: 'Veo3' },
+                            { kind: 'comic', image: 'assets/img/dramai-4.jpg' },
+                            { kind: 'comic', image: 'assets/img/dramai-5.jpg' },
+                            { kind: 'comic', image: 'assets/img/dramai-6.jpg' }
+                        ]
+                    },
+                    {
+                        name: { en: 'Promo videos', zh: '宣传视频' },
+                        note: { en: 'Three promo videos a day for one month.', zh: '一个月里每天 3 条宣传视频。' },
+                        scenes: [
+                            { kind: 'promo', video: 'assets/video/dramai/promo-01.mp4', poster: 'assets/video/dramai/promo-01.jpg', duration: 22.31, tool: 'Keling' },
+                            { kind: 'promo', video: 'assets/video/dramai/promo-02.mp4', poster: 'assets/video/dramai/promo-02.jpg', duration: 12.35, tool: 'Keling' },
+                            { kind: 'promo', video: 'assets/video/dramai/promo-03.mp4', poster: 'assets/video/dramai/promo-03.jpg', duration: 12.68, tool: 'Keling' }
+                        ]
+                    }
+                ],
+                steps: [
+                    { title: { en: 'Beat', zh: '一场戏' }, text: { en: 'I write the beat for the scene from the show\'s storyline.', zh: '我根据节目的故事线写出这一场戏。' }, tag: { type: 'me' } },
+                    { title: { en: 'Image', zh: '出图' }, text: { en: 'I prompt and pick the key image for the scene.', zh: '我写提示词、挑出这场戏的关键画面。' }, tag: { type: 'tool', text: { en: 'Lovart · GPT', zh: 'Lovart · GPT' } } },
+                    { title: { en: 'Clip', zh: '成片' }, text: { en: 'I animate it into a short clip, with the image as its first or last frame.', zh: '我把这张图做成短片，图就是片子的首帧或末帧。' }, tag: { type: 'tool', text: { en: 'Keling · Veo3', zh: '可灵 · Veo3' } } },
+                    { title: { en: 'On air', zh: '上线' }, text: { en: 'Clips and daily promo videos went out with the show.', zh: '片段和每天的宣传视频随节目发出。' } }
+                ]
+            },
             facts: [
                 { label: { en: 'Role', zh: '职位' }, value: { en: 'AI Game Designer', zh: 'AI 游戏设计师' } },
                 { label: { en: 'Studio', zh: '公司' }, value: { en: 'Cuboid.AI · Burlingame, CA', zh: 'Cuboid.AI · 加州' } },
@@ -745,21 +824,23 @@ document.addEventListener('DOMContentLoaded', function() {
                 { label: { en: 'Worked with', zh: '协作' }, value: { en: 'AI developer team', zh: 'AI 开发团队' } }
             ],
             challenge: {
-                en: 'Multi-agent LLM stories drift by default: agents forget goals, contradict each other, and produce walls of text nobody wants to read. The design problem was keeping AI-generated drama legible and playable — giving players real agency without scripting away the surprise.',
-                zh: '多智能体 LLM 叙事默认会失控：智能体忘记目标、互相矛盾、产出没人想读的大段文字。设计问题在于让 AI 生成的戏剧保持可读、可玩——给玩家真实的参与感，又不用剧本扼杀意外性。'
+                en: 'A live stream can\'t be edited: left alone, multi-agent LLM stories drift on air — agents forget goals, contradict each other, and fill the screen with text nobody watches. The design problem was keeping AI-generated drama watchable and playable in real time — letting viewers join in through chat without scripting away the surprise — and giving each show pictures worth tuning in for.',
+                zh: '直播没法剪辑：多智能体 LLM 叙事放着不管就会在直播里失控——智能体忘记目标、互相矛盾、满屏没人看的文字。设计问题在于让 AI 生成的戏剧实时可看、可玩——观众能通过聊天参与，又不用剧本扼杀意外性；同时每档节目要有值得点进来看的画面。'
             },
             designed: {
                 en: [
+                    { t: 'Live show loop', d: 'storytelling and gameplay foundation built with the AI developer team: AI agents act out the story on stream, viewers join in through live chat' },
                     { t: 'Multi-agent narrative systems', d: 'emotional logic, role constraints, and conflict rules for a cast of ~10 agents' },
                     { t: 'Prompt guardrails', d: 'reduced hallucination and out-of-character behavior, keeping narration aligned with gameplay goals' },
-                    { t: 'Storytelling & gameplay foundation', d: 'core features built together with the AI developer team' },
-                    { t: 'Visual & UX pipeline', d: 'image/art via Lovart, Veo3, Keling, GPT; flowcharts and UX planning in Figma' }
+                    { t: 'AI comics & short drama', d: '120+ images and 120+ clips for both shows, "100 Times in Love" and "Tariffs on Mars": image first in Lovart or GPT, then animated in Keling or Veo3' },
+                    { t: 'UX planning', d: 'flowcharts and UX flows in Figma' }
                 ],
                 zh: [
+                    { t: '直播节目循环', d: '与 AI 开发团队共同搭建叙事与玩法基础：AI 智能体在直播里演出故事，观众通过聊天参与' },
                     { t: '多智能体叙事系统', d: '为约 10 个智能体定义情绪逻辑、角色约束与冲突规则' },
                     { t: 'Prompt 护栏', d: '降低幻觉与 OOC（出戏）行为，保证叙事与玩法目标一致' },
-                    { t: '叙事与玩法基础', d: '与 AI 开发团队共同搭建核心功能' },
-                    { t: '视觉与 UX 管线', d: 'Lovart、Veo3、可灵、GPT 产出图像美术；Figma 梳理流程与 UX' }
+                    { t: 'AI 漫画与 AI 短剧', d: '为两档节目《100 Times in Love》《Tariffs on Mars》制作 120+ 张图和 120+ 条片段：先用 Lovart 或 GPT 出图，再用可灵或 Veo3 做成视频' },
+                    { t: 'UX 规划', d: '用 Figma 梳理流程与 UX' }
                 ]
             },
             tradeoff: {
@@ -767,12 +848,12 @@ document.addEventListener('DOMContentLoaded', function() {
                 zh: '护栏还是惊喜：我选了在提示词里写死角色约束和冲突规则，用一部分智能体的即兴换来更少的幻觉和出戏台词。'
             },
             outcome: {
-                en: 'Shipped as the platform\'s core experience — around 10 AI agents across two live scenes at dramai.world.',
-                zh: '成为平台核心体验——约 10 个 AI 智能体分布在两个上线场景，见 dramai.world。'
+                en: 'Two shows went live on dramai.world — "100 Times in Love" and "Tariffs on Mars" — played by around 10 AI agents. For them I produced 120+ AI images and 120+ AI videos, plus three promo videos a day for a month.',
+                zh: '两档节目在 dramai.world 上线直播——《100 Times in Love》和《Tariffs on Mars》，由约 10 个 AI 智能体出演。我为它们制作了 120+ 张 AI 图片和 120+ 条 AI 视频，另有一个月每天 3 条宣传视频。'
             },
             description: {
-                en: 'Dramai.AI is an Interactive Social AGI Playground - Building a Digital Civilization Sandbox for AI-Human Co-evolution with multi-agent storytelling. This innovative platform creates a virtual world where AI agents and humans can interact, collaborate, and co-create stories in real-time.\n\nThe platform represents a breakthrough in AI-human interaction, where multiple AI agents with distinct personalities, backgrounds, and motivations interact with each other and with human users in a persistent virtual world. Each AI agent has its own goals, relationships, and evolving storylines that create an ever-changing narrative landscape.\n\nAs a key contributor to this project, I was involved in designing the interaction systems that govern how AI agents behave, make decisions, and form relationships with both other agents and human participants. The challenge was to create believable, engaging characters that could maintain consistency while adapting to unexpected situations and user inputs.\n\nThe project explores themes of digital consciousness, artificial society, and the future of human-AI collaboration. It serves as both an entertainment platform and a research environment for studying emergent behaviors in multi-agent systems.\n\nReflection: Working on Dramai.AI gave me invaluable experience in designing complex AI behavior systems and understanding the nuances of human-AI interaction. The project challenged me to think about AI not just as a tool, but as potential collaborators in creative processes. I learned about the importance of creating AI personalities that feel authentic while maintaining the flexibility to respond to dynamic storytelling scenarios. This project opened my eyes to the potential of AI as creative partners rather than just functional assistants.',
-                zh: 'Dramai.AI是一个互动社交AGI游乐场 - 构建AI-人类共同进化的数字文明沙盒，具有多智能体叙事功能。这个创新平台创建了一个虚拟世界，AI智能体和人类可以实时互动、协作和共同创作故事。\n\n该平台代表了AI-人类交互的突破，多个具有不同个性、背景和动机的AI智能体在持续的虚拟世界中相互交互，并与人类用户互动。每个AI智能体都有自己的目标、关系和不断发展的故事线，创造了一个不断变化的叙事景观。\n\n作为这个项目的重要贡献者，我参与设计了控制AI智能体行为、决策制定以及与其他智能体和人类参与者形成关系的交互系统。挑战在于创造可信、引人入胜的角色，这些角色能够保持一致性，同时适应意外情况和用户输入。\n\n该项目探索了数字意识、人工社会和人类-AI协作未来的主题。它既是一个娱乐平台，也是研究多智能体系统中涌现行为的研究环境。\n\n反思：在Dramai.AI的工作让我在设计复杂AI行为系统和理解人类-AI交互的细微差别方面获得了宝贵经验。这个项目挑战我不仅将AI视为工具，而且视为创意过程中的潜在合作者。我学会了创造感觉真实的AI个性的重要性，同时保持响应动态叙事场景的灵活性。这个项目让我看到了AI作为创意伙伴而不仅仅是功能助手的潜力。'
+                en: 'Dramai.AI is an interactive live-stream game: a cast of AI agents lives in a pixel town and plays out a drama in real time, while viewers watch the stream and join in through live chat.\n\nIt ran as two shows: "100 Times in Love", a romance, and "Tariffs on Mars", a satire about a cold war over Mars. Each agent has its own personality, goals and relationships, so the story comes out of the cast instead of a fixed script.\n\nMy work had two halves. On the systems side, I designed how the agents behave: emotional logic, role constraints, conflict rules, and the prompt guardrails that keep them in character on air. On the content side, I produced the visual story material for the shows with AI tools: comic panels and short-drama clips for both storylines, made with Lovart, GPT, Keling and Veo3, so each show had something to watch and not only something to read.\n\nReflection: on a live stream, AI characters are judged like performers. Staying in character matters more than being clever, which is why I leaned on guardrails. And viewers come for pictures before paragraphs, which is why the comics and short dramas were part of the design work, not decoration.',
+                zh: 'Dramai.AI 是一个互动直播游戏：一组 AI 智能体住在像素小镇里实时演出剧情，观众一边看直播，一边通过聊天参与。\n\n它以两档节目的形式上线：恋爱题材的《100 Times in Love》，和讲火星冷战的讽刺剧《Tariffs on Mars》。每个智能体都有自己的性格、目标和关系，所以故事是角色演出来的，不是写死的剧本。\n\n我的工作分两半。系统这边，我设计智能体怎么行动：情绪逻辑、角色约束、冲突规则，以及让它们在直播里不出戏的提示词护栏。内容这边，我用 AI 工具制作节目的视觉故事内容：两条故事线的漫画分镜和短剧片段，工具是 Lovart、GPT、可灵和 Veo3，让每档节目有东西可看，而不只是有字可读。\n\n反思：在直播里，AI 角色是被当成演员来评判的。不出戏比耍聪明更重要，所以我选择依靠护栏。观众先看画面再看文字，所以漫画和短剧是设计工作的一部分，不是装饰。'
             },
             features: {
                 en: [
@@ -795,8 +876,8 @@ document.addEventListener('DOMContentLoaded', function() {
                 ]
             },
             technologies: {
-                en: ['Large Language Models', 'Multi-Agent Systems', 'Real-time Communication', 'Behavioral AI', 'Natural Language Processing', 'Social Simulation', 'Interactive Storytelling'],
-                zh: ['大型语言模型', '多智能体系统', '实时通信', '行为AI', '自然语言处理', '社会模拟', '互动叙事']
+                en: ['Interactive Live Streaming', 'Multi-Agent Systems', 'LLM Prompt Design', 'AI Image Generation', 'AI Short Drama & Video', 'Audience Participation', 'Interactive Storytelling'],
+                zh: ['互动直播', '多智能体系统', 'LLM 提示词设计', 'AI 图像生成', 'AI 短剧与视频', '观众参与', '互动叙事']
             },
             links: [
                 {
@@ -1251,6 +1332,320 @@ document.addEventListener('DOMContentLoaded', function() {
         box.hidden = rows.length < 2;
     }
 
+    // ---- Pixel TV: an entry with `tv.channels` replaces the left column (still image + gallery)
+    // with full-width windows: the TV set (square screen + shelves of thumbnails), a "how it's made" strip,
+    // and the readme. A scene is either a short video (with its poster) or a still image.
+    // Runtime state (tvState: current channel / scene / which shelves are unfolded) is NOT saved -- deliberate
+    // exemption: it is view position only, like the rest of the page's runtime state (preferredLanguage stays
+    // the only persisted key). A language switch re-renders but keeps tvState; a reload starts at channel 1, scene 1.
+    // Every clickable carries serializable ids (data-tv-ch / data-tv-scene / data-tv-more); ONE delegated
+    // listener (tvDispatch) looks them up. No per-button closures with business meaning.
+    const TV_FOLD = 6; // thumbnails shown per shelf before the "+N" slot
+    const TV_TEXT = {
+        now: { en: 'Now showing', zh: '正在播放' },
+        scene: { en: 'Scene', zh: '场次' },
+        sceneAria: { en: 'scene', zh: '第' },
+        me: { en: 'me', zh: '我' },
+        meTag: { en: 'ME', zh: '我' },
+        less: { en: 'LESS', zh: '收起' },
+        selected: { en: 'SELECTED SCENES', zh: '精选场次' },
+        image: { en: 'Image', zh: '图片' },
+        video: { en: 'Video', zh: '视频' },
+        script: { en: 'Script, direction, edit', zh: '剧本、导演、剪辑' },
+        comic: { en: 'AI comic panel', zh: 'AI 漫画分镜' },
+        comicScript: { en: 'Script and lettering', zh: '剧本与对白' },
+        reel: { en: 'Cut from the clips below.', zh: '由下面的片段剪成。' }
+    };
+    const tvState = { gameId: null, ch: 0, scene: 0, open: {} };
+    let tvNoise = '';
+
+    // A small tile of pastel static, drawn once and reused for every channel change
+    function tvNoiseUrl() {
+        if (tvNoise) return tvNoise;
+        const canvas = document.createElement('canvas');
+        canvas.width = 64;
+        canvas.height = 48;
+        const ctx = canvas.getContext('2d');
+        if (!ctx) return '';
+        const palette = ['#ffffff', '#e9e6f7', '#9376e0', '#ff9eaa', '#6c5ce7', '#ffffff'];
+        for (let y = 0; y < 48; y++) {
+            for (let x = 0; x < 64; x++) {
+                ctx.fillStyle = palette[Math.floor(Math.random() * palette.length)];
+                ctx.fillRect(x, y, 1, 1);
+            }
+        }
+        tvNoise = canvas.toDataURL();
+        return tvNoise;
+    }
+
+    function tvEl(tag, className, text) {
+        const node = document.createElement(tag);
+        if (className) node.className = className;
+        if (text != null) node.textContent = text;
+        return node;
+    }
+
+    function tvButton(className, attrs, text) {
+        const button = tvEl('button', className, text);
+        button.type = 'button';
+        Object.keys(attrs).forEach(key => button.setAttribute(key, String(attrs[key])));
+        return button;
+    }
+
+    // The credit line for one scene, chosen by its kind (covers, live views and promo videos have none)
+    function tvCredit(tv, scene, lang) {
+        const sep = lang === 'zh' ? '：' : ': ';
+        const gap = '　';
+        const imageTools = tv.imageTools.join(' · ');
+        if (scene.kind === 'drama') {
+            const tool = tv.toolNames[scene.tool] ? tv.toolNames[scene.tool][lang] : scene.tool;
+            return `${TV_TEXT.image[lang]}${sep}${imageTools}${gap}→${gap}${TV_TEXT.video[lang]}${sep}${tool}${gap}·${gap}${TV_TEXT.script[lang]}${sep}${TV_TEXT.me[lang]}`;
+        }
+        if (scene.kind === 'comic') {
+            return `${TV_TEXT.comic[lang]}${sep}${imageTools}${gap}·${gap}${TV_TEXT.comicScript[lang]}${sep}${TV_TEXT.me[lang]}`;
+        }
+        if (scene.kind === 'reel') return TV_TEXT.reel[lang];
+        return '';
+    }
+
+    function buildTvSet(tv, lang) {
+        const pixel = tvEl('div', 'pixel-tv');
+
+        // left: screen
+        const set = tvEl('div', 'tv-set');
+        const bar = tvEl('div', 'tv-bar');
+        bar.appendChild(tvEl('span', 'tv-plate'));
+        bar.appendChild(tvEl('span', 'tv-kind'));
+        set.appendChild(bar);
+
+        const screen = tvEl('div', 'tv-screen');
+        screen.appendChild(tvEl('img', 'tv-frame'));
+        const video = tvEl('video', 'tv-video');
+        video.controls = true;
+        video.preload = 'none'; // never autoplay, never preload: the viewer presses play
+        video.setAttribute('playsinline', '');
+        video.hidden = true;
+        screen.appendChild(video);
+        const fuzz = tvEl('div', 'tv-static');
+        fuzz.setAttribute('aria-hidden', 'true');
+        fuzz.style.backgroundImage = `url(${tvNoiseUrl()})`;
+        fuzz.addEventListener('animationend', () => fuzz.classList.remove('is-on'));
+        screen.appendChild(fuzz);
+        set.appendChild(screen);
+
+        const now = tvEl('div', 'tv-now');
+        now.appendChild(tvEl('span', 'tv-now-label', TV_TEXT.now[lang]));
+        now.appendChild(tvEl('span', 'tv-now-title'));
+        const countWrap = tvEl('span', 'tv-count-wrap');
+        countWrap.appendChild(tvEl('span', 'tv-count-label', TV_TEXT.scene[lang]));
+        countWrap.appendChild(tvEl('span', 'tv-count'));
+        now.appendChild(countWrap);
+        set.appendChild(now);
+        set.appendChild(tvEl('p', 'tv-credit'));
+        pixel.appendChild(set);
+
+        // right: stats + shelves
+        const side = tvEl('div', 'tv-side');
+        const stats = tvEl('dl', 'tv-stats');
+        tv.stats.forEach(stat => { // facts stated in the data, shown as-is
+            const cell = tvEl('div', 'tv-stat');
+            cell.appendChild(tvEl('dd', 'tv-stat-num', stat.value));
+            cell.appendChild(tvEl('dt', 'tv-stat-label', stat.label[lang]));
+            stats.appendChild(cell);
+        });
+        side.appendChild(stats);
+        side.appendChild(tvEl('h4', 'tv-selected', TV_TEXT.selected[lang]));
+
+        tv.channels.forEach((channel, ci) => {
+            const shelf = tvEl('div', 'tv-shelf');
+            const head = tvButton('tv-shelf-head', { 'data-tv-ch': ci, 'aria-pressed': 'false' });
+            head.appendChild(tvEl('span', 'tv-shelf-num', String(ci + 1)));
+            head.appendChild(tvEl('span', 'tv-shelf-name', channel.name[lang]));
+            if (channel.genre) head.appendChild(tvEl('span', 'tv-shelf-genre', channel.genre[lang]));
+            shelf.appendChild(head);
+
+            const grid = tvEl('div', 'tv-thumbs');
+            channel.scenes.forEach((scene, si) => {
+                const thumb = tvButton('tv-thumb', { 'data-tv-ch': ci, 'data-tv-scene': si, 'aria-pressed': 'false' });
+                thumb.setAttribute('aria-label', `${channel.name[lang]} ${TV_TEXT.sceneAria[lang]} ${si + 1}`);
+                const image = tvEl('img');
+                image.loading = 'lazy';
+                image.decoding = 'async';
+                image.src = scene.video ? scene.poster : scene.image;
+                image.alt = '';
+                thumb.appendChild(image);
+                thumb.appendChild(tvEl('span', 'tv-thumb-n', String(si + 1)));
+                if (scene.video) thumb.appendChild(tvEl('span', 'tv-thumb-play'));
+                if (si >= TV_FOLD) thumb.setAttribute('data-tv-extra', '');
+                grid.appendChild(thumb);
+            });
+            if (channel.scenes.length > TV_FOLD) {
+                grid.appendChild(tvButton('tv-thumb tv-more', { 'data-tv-more': ci, 'aria-expanded': 'false' }, `+${channel.scenes.length - TV_FOLD}`));
+            }
+            shelf.appendChild(grid);
+            side.appendChild(shelf);
+        });
+        pixel.appendChild(side);
+        return pixel;
+    }
+
+    function buildTvHow(tv, lang) {
+        const how = tvEl('div', 'tv-how');
+        how.setAttribute('data-win', 'how_its_made.txt');
+        const body = tvEl('div', 'tv-how-body');
+        const flow = tvEl('ol', 'tv-flow');
+        tv.steps.forEach((step, index) => {
+            const card = tvEl('li', 'tv-step-card');
+            card.appendChild(tvEl('span', 'tv-step-num', String(index + 1)));
+            card.appendChild(tvEl('h4', 'tv-step-title', step.title[lang]));
+            card.appendChild(tvEl('p', 'tv-step-text', step.text[lang]));
+            if (step.tag && step.tag.type === 'me') card.appendChild(tvEl('span', 'tv-tag is-me', TV_TEXT.meTag[lang]));
+            if (step.tag && step.tag.type === 'tool') card.appendChild(tvEl('span', 'tv-tag is-tool', step.tag.text[lang]));
+            flow.appendChild(card);
+        });
+        body.appendChild(flow);
+        const log = tvEl('div', 'tv-log');
+        log.setAttribute('data-win', 'promo_log');
+        log.appendChild(tvEl('h4', 'tv-log-title', tv.promo.title[lang]));
+        const cal = tvEl('ol', 'tv-cal'); // generated from tv.promo (days, perDay), not hand-written
+        for (let day = 1; day <= tv.promo.days; day++) {
+            const cell = tvEl('li', 'tv-day');
+            cell.appendChild(tvEl('span', 'tv-day-n', String(day)));
+            const dots = tvEl('span', 'tv-dots');
+            for (let k = 0; k < tv.promo.perDay; k++) dots.appendChild(tvEl('i', 'tv-dot'));
+            cell.appendChild(dots);
+            cal.appendChild(cell);
+        }
+        log.appendChild(cal);
+        body.appendChild(log);
+        how.appendChild(body);
+        return how;
+    }
+
+    function paintTv(win, game, lang, withStatic) {
+        const tv = game.tv;
+        const channel = tv.channels[tvState.ch];
+        const total = channel.scenes.length;
+        const scene = channel.scenes[tvState.scene];
+        const img = win.querySelector('.tv-frame');
+        const video = win.querySelector('.tv-video');
+
+        // a different scene always stops whatever is playing before the screen swaps
+        if (scene.video) {
+            img.hidden = true;
+            video.hidden = false;
+            if (video.getAttribute('src') !== scene.video) {
+                video.pause();
+                video.setAttribute('poster', scene.poster);
+                video.setAttribute('src', scene.video);
+            }
+        } else {
+            if (video.getAttribute('src')) {
+                video.pause();
+                video.removeAttribute('src');
+                video.removeAttribute('poster');
+                video.load();
+            }
+            video.hidden = true;
+            img.hidden = false;
+            if (img.getAttribute('src') !== scene.image) img.src = scene.image;
+            img.alt = `${channel.name[lang]} · ${tv.kinds[scene.kind][lang]} ${tvState.scene + 1}/${total}`;
+        }
+
+        win.querySelector('.tv-plate').textContent = `CH ${tvState.ch + 1}`;
+        win.querySelector('.tv-kind').textContent = tv.kinds[scene.kind][lang];
+        win.querySelector('.tv-now-title').textContent = channel.name[lang];
+        win.querySelector('.tv-count').textContent = `${tvState.scene + 1}/${total}`;
+
+        const credit = win.querySelector('.tv-credit');
+        credit.innerHTML = '';
+        const lines = [channel.note ? channel.note[lang] : '', tvCredit(tv, scene, lang)].filter(Boolean);
+        lines.forEach(line => credit.appendChild(tvEl('span', 'tv-credit-item', line)));
+
+        win.querySelectorAll('.tv-shelf').forEach((shelf, ci) => {
+            const open = !!tvState.open[ci];
+            shelf.classList.toggle('is-current', ci === tvState.ch);
+            shelf.querySelector('.tv-shelf-head').setAttribute('aria-pressed', String(ci === tvState.ch));
+            shelf.querySelectorAll('.tv-thumb[data-tv-scene]').forEach(thumb => {
+                const current = ci === tvState.ch && Number(thumb.getAttribute('data-tv-scene')) === tvState.scene;
+                thumb.setAttribute('aria-pressed', String(current));
+                thumb.hidden = thumb.hasAttribute('data-tv-extra') && !open;
+            });
+            const more = shelf.querySelector('.tv-more');
+            if (more) {
+                const extra = tv.channels[ci].scenes.length - TV_FOLD;
+                more.setAttribute('aria-expanded', String(open));
+                more.textContent = open ? TV_TEXT.less[lang] : `+${extra}`;
+            }
+        });
+
+        if (withStatic) {
+            const fuzz = win.querySelector('.tv-static');
+            fuzz.classList.remove('is-on');
+            void fuzz.offsetWidth; // restart the burst
+            fuzz.classList.add('is-on');
+        }
+    }
+
+    // The single delegated listener: ids live in data-tv-* attributes, state changes go through tvState
+    function tvDispatch(event) {
+        const win = event.currentTarget;
+        const target = event.target.closest('[data-tv-ch], [data-tv-more]');
+        if (!target || !win.contains(target)) return;
+        const entry = gameData[tvState.gameId];
+        if (!entry || !entry.tv) return;
+        const activeLang = document.documentElement.lang === 'zh' ? 'zh' : 'en';
+        let withStatic = false;
+        if (target.hasAttribute('data-tv-more')) {
+            const key = Number(target.getAttribute('data-tv-more'));
+            tvState.open[key] = !tvState.open[key];
+        } else {
+            const ch = Number(target.getAttribute('data-tv-ch'));
+            const hasScene = target.hasAttribute('data-tv-scene');
+            if (!entry.tv.channels[ch]) return;
+            const scene = hasScene ? Number(target.getAttribute('data-tv-scene')) : 0;
+            if (ch !== tvState.ch) {
+                tvState.ch = ch;
+                tvState.scene = scene;
+                withStatic = true; // static only when the channel changes, not between scenes of one show
+            } else if (hasScene) {
+                tvState.scene = scene;
+            } else {
+                return;
+            }
+        }
+        paintTv(win, entry, activeLang, withStatic);
+    }
+
+    function renderTv(game, lang) {
+        const main = document.querySelector('.game-detail-main');
+        const left = document.querySelector('.game-detail-left');
+        if (!main) return;
+        main.querySelectorAll('.tv-window, .tv-how').forEach(node => node.remove());
+        const tv = game.tv;
+        if (!tv || !tv.channels || !tv.channels.length) {
+            main.classList.remove('has-tv');
+            if (left) left.hidden = false;
+            return;
+        }
+        if (tvState.gameId !== currentGameId) {
+            tvState.gameId = currentGameId;
+            tvState.ch = 0;
+            tvState.scene = 0;
+            tvState.open = {};
+        }
+        main.classList.add('has-tv');
+        if (left) left.hidden = true;
+        const info = main.querySelector('.game-detail-info');
+        const win = tvEl('div', 'tv-window');
+        win.setAttribute('data-win', tv.win || 'preview.exe');
+        win.appendChild(buildTvSet(tv, lang));
+        win.addEventListener('click', tvDispatch);
+        main.insertBefore(win, info);
+        main.insertBefore(buildTvHow(tv, lang), info);
+        paintTv(win, game, lang, false);
+    }
+
     // Function to load game details
     function loadGameDetails(gameId, lang) {
         const game = gameData[gameId];
@@ -1309,6 +1704,7 @@ document.addEventListener('DOMContentLoaded', function() {
         }
 
         renderGlance(game, lang);
+        renderTv(game, lang);
 
         // Optional case-study sections: only shown when the game provides them
         [
@@ -1385,7 +1781,7 @@ document.addEventListener('DOMContentLoaded', function() {
         
         // Update gallery: only show images beyond the main preview
         const galleryContainer = document.getElementById('game-gallery');
-        const extraImages = (game.gallery || []).filter(src => src !== game.image);
+        const extraImages = game.tv ? [] : (game.gallery || []).filter(src => src !== game.image);
         if (extraImages.length > 0) {
             galleryContainer.style.display = 'block';
             const galleryImages = galleryContainer.querySelector('.gallery-images');
