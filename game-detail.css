@@ -616,12 +616,12 @@ html[lang="zh"] .game-gallery h3 {
    dramai_tv.exe (set + shelves), how_its_made.txt (flow + promo_log), readme.txt.
    Only existing CSS variables; spacing / borders / shadow offsets are multiples of 4px. */
 
-.game-detail-main.has-tv {
+.game-detail-main.has-device {
     grid-template-columns: minmax(0, 1fr);
     gap: 32px;
 }
 
-.game-detail-main.has-tv .game-detail-left {
+.game-detail-main.has-device .game-detail-left {
     display: none;
 }
 
@@ -1188,40 +1188,51 @@ html[lang="zh"] .game-gallery h3 {
 
 /* ---- window three: readme, wide layout ---- */
 
-.has-tv .game-detail-info .game-info-section p {
+.has-device .game-detail-info .game-info-section p {
     max-width: 68ch;
 }
 
 @media (min-width: 1100px) {
-    .has-tv .game-detail-info {
+    .has-device .game-detail-info {
         column-count: 2;
         column-gap: 48px;
     }
 
-    .has-tv [data-win].game-detail-info::before {
+    .has-device [data-win].game-detail-info::before {
         column-span: all;
     }
 
-    .has-tv .game-detail-info .game-info-section {
+    .has-device .game-detail-info .game-info-section {
         break-inside: avoid;
     }
 
-    .has-tv #section-features {
+    .has-device #section-features {
         break-before: column;
         margin-top: 24px;
+    }
+
+    /* a device figure (Petch) opens the second column instead */
+    .has-device #section-figure {
+        break-before: column;
+    }
+
+    .has-device #section-figure + #section-features {
+        break-before: auto;
     }
 }
 
 /* flattened (narrow) order: glance, tv, how, then the readme sections */
 @media (max-width: 1099px) {
-    .tv-window { order: 4; }
+    .tv-window,
+    .dev-window { order: 4; }
     .tv-how { order: 5; }
-    .has-tv #section-facts { order: 6; }
-    .has-tv #section-overview { order: 7; }
-    .has-tv #section-team { order: 8; }
-    .has-tv #section-challenge { order: 9; }
-    .has-tv #section-features { order: 10; }
-    .has-tv #section-links { order: 11; }
+    .has-device #section-facts { order: 6; }
+    .has-device #section-overview { order: 7; }
+    .has-device #section-team { order: 8; }
+    .has-device #section-challenge { order: 9; }
+    .has-device #section-figure,
+    .has-device #section-features { order: 10; }
+    .has-device #section-links { order: 11; }
 }
 
 @media (max-width: 480px) {
@@ -1265,4 +1276,695 @@ html[lang="zh"] .tv-shelf-genre {
     .tv-kind::before {
         animation: none;
     }
+}
+
+/* ---- Devices: personality_dex.exe (Petch), combat_ai.exe (GoT), narrative_kit.txt (Revelation) ----
+   Same full-width slot and layout path as the TV (.has-device). No new variables, no animation;
+   spacing / borders / shadow offsets in multiples of 4px. */
+
+.dev-window {
+    min-width: 0;
+}
+
+.dev-body {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    padding: 16px;
+}
+
+@media (min-width: 1100px) {
+    .dev-body {
+        padding: 24px;
+    }
+}
+
+.dev-cols {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+    align-items: start;
+}
+
+@media (min-width: 769px) {
+    .dev-cols {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+        gap: 32px;
+    }
+}
+
+.dev-main,
+.dev-side {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    min-width: 0;
+}
+
+.tv-stats.dev-stats {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.dev-label {
+    margin: 0;
+    font-family: var(--f-head);
+    font-size: 10px;
+    line-height: 1.4;
+    color: var(--purple);
+    text-transform: uppercase;
+}
+
+.dev-card-title {
+    margin: 0;
+    font-family: var(--f-head);
+    font-size: 12px;
+    line-height: 1.4;
+    color: var(--purple-deep);
+    text-transform: uppercase;
+    overflow-wrap: anywhere;
+}
+
+/* shared screenshot strip: big view + thumbnails */
+.dev-shots {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    min-width: 0;
+}
+
+.dev-shot-view {
+    position: relative;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    border: 4px solid var(--border);
+    background-color: var(--panel-2);
+    background-image:
+        linear-gradient(45deg, var(--bg) 25%, transparent 25%, transparent 75%, var(--bg) 75%),
+        linear-gradient(45deg, var(--bg) 25%, transparent 25%, transparent 75%, var(--bg) 75%);
+    background-size: 8px 8px;
+    background-position: 0 0, 4px 4px;
+}
+
+.dev-shot-img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.dev-shot-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.dev-shot-thumb {
+    position: relative;
+    width: 96px;
+    aspect-ratio: 16 / 9;
+    padding: 0;
+    overflow: hidden;
+    background: var(--panel-2);
+    border: 4px solid var(--border);
+    cursor: pointer;
+}
+
+.dev-shot-thumb img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.dev-shot-thumb[aria-pressed="true"] {
+    border-color: var(--pink-text);
+    box-shadow: 4px 4px 0 var(--hard);
+}
+
+.dev-note {
+    margin: 0;
+    font-family: var(--f-body);
+    font-size: 18px;
+    line-height: 1.3;
+    color: var(--dim);
+}
+
+/* small non-clickable flow with pixel arrows (Petch) */
+.dev-flow {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 24px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.dev-flow-step {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 0;
+    padding: 8px 4px;
+    font-family: var(--f-body);
+    font-size: 18px;
+    line-height: 1.1;
+    text-align: center;
+    color: var(--ink);
+    background: var(--panel-2);
+    border: 4px solid var(--border);
+    overflow-wrap: anywhere;
+}
+
+.dev-flow-step + .dev-flow-step::before,
+.combat-step + .combat-step::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    height: 4px;
+    margin-top: -2px;
+    background: var(--purple);
+}
+
+.dev-flow-step + .dev-flow-step::after,
+.combat-step + .combat-step::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    margin-top: -6px;
+    border-top: 6px solid transparent;
+    border-bottom: 6px solid transparent;
+    border-left: 8px solid var(--purple);
+}
+
+.dev-flow-step + .dev-flow-step::before {
+    left: -24px;
+    width: 12px;
+}
+
+.dev-flow-step + .dev-flow-step::after {
+    left: -12px;
+}
+
+/* -- dex (Petch) -- */
+
+/* stats row with the golden pixel dog at its right end; flow strip with the westie at its end */
+.dex-top,
+.dex-strip {
+    display: flex;
+    align-items: flex-end;
+    gap: 16px;
+    min-width: 0;
+}
+
+.dex-top > .dev-stats,
+.dex-strip > .dev-flow {
+    flex: 1;
+    min-width: 0;
+}
+
+.dex-strip {
+    align-items: center;
+}
+
+.dex-pixel {
+    flex: none;
+    display: block;
+    width: auto;
+    height: auto;
+    image-rendering: pixelated;
+}
+
+/* grid on the left, card on the right */
+@media (min-width: 769px) {
+    .dex-cols {
+        grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+    }
+}
+
+.dex-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.dex-row {
+    display: grid;
+    grid-template-columns: 104px minmax(0, 1fr);
+    gap: 8px;
+    align-items: center;
+}
+
+/* the head icons carry the group colour, so the row labels stay one colour */
+.dex-group {
+    padding: 4px 8px;
+    font-family: var(--f-body);
+    font-size: 18px;
+    line-height: 1.2;
+    color: var(--panel);
+    background: var(--purple-deep);
+    overflow-wrap: anywhere;
+}
+
+.dex-tiles {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 8px;
+}
+
+/* Latin numbers keep the pixel headline face in both languages (as the window title bars do) */
+.dev-stats .tv-stat-num {
+    font-family: 'Press Start 2P', monospace;
+}
+
+.dex-tile {
+    aspect-ratio: 1;
+    min-width: 0;
+    padding: 4px;
+    background: var(--panel);
+    border: 4px solid var(--border);
+    cursor: pointer;
+}
+
+.dex-tile img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.dex-tile:hover {
+    background: var(--panel-2);
+}
+
+.dex-tile[aria-pressed="true"] {
+    border-color: var(--pink-text);
+    box-shadow: 4px 4px 0 var(--hard);
+}
+
+.dex-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 16px;
+    background: var(--panel);
+    border: 4px solid var(--border);
+    box-shadow: 4px 4px 0 var(--hard);
+}
+
+/* the whole archetype card, never cropped */
+.dex-card-art {
+    display: block;
+    align-self: center;
+    width: 100%;
+    max-width: 240px;
+    height: auto;
+    aspect-ratio: 360 / 652;
+    object-fit: contain;
+}
+
+.dex-card-group {
+    padding: 0 8px;
+    font-family: var(--f-body);
+    font-size: 18px;
+    line-height: 1.4;
+    color: var(--panel);
+    background: var(--purple-deep);
+}
+
+.dex-card-fields {
+    align-self: stretch;
+    margin: 0;
+}
+
+.dex-card-fields[hidden] {
+    display: none;
+}
+
+.dex-card-note {
+    margin: 0;
+    font-family: var(--f-body);
+    font-size: 18px;
+    line-height: 1.3;
+    color: var(--dim);
+}
+
+.dex-field {
+    display: grid;
+    grid-template-columns: 144px minmax(0, 1fr);
+    gap: 12px;
+    align-items: center;
+    padding: 8px 0;
+    border-bottom: 2px dashed var(--panel-2);
+}
+
+.dex-field:last-child {
+    border-bottom: 0;
+}
+
+.dex-field dt,
+.dev-pair dt {
+    font-family: var(--f-body);
+    font-size: 18px;
+    line-height: 1.2;
+    color: var(--purple-deep);
+    text-transform: uppercase;
+}
+
+.dex-field dd,
+.dev-pair dd {
+    margin: 0;
+    min-width: 0;
+}
+
+.dev-figure img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 4px solid var(--border);
+}
+
+/* -- combat (GoT) -- */
+.combat-flow {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 48px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.combat-step {
+    position: relative;
+    display: flex;
+    min-width: 0;
+}
+
+.combat-step + .combat-step::before {
+    left: -40px;
+    width: 24px;
+}
+
+.combat-step + .combat-step::after {
+    left: -16px;
+}
+
+.combat-node {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: 100%;
+    padding: 12px;
+    text-align: left;
+    color: var(--purple-deep);
+    background: var(--panel);
+    border: 4px solid var(--border);
+    cursor: pointer;
+}
+
+.combat-node:hover {
+    background: var(--panel-2);
+}
+
+.combat-node[aria-pressed="true"] {
+    color: var(--panel);
+    background: var(--blue);
+    box-shadow: 4px 4px 0 var(--hard);
+}
+
+.combat-node-name {
+    min-width: 0;
+    font-family: var(--f-head);
+    font-size: 10px;
+    line-height: 1.4;
+    text-transform: uppercase;
+    overflow-wrap: anywhere;
+}
+
+/* the fixed last step: a plain block, not a button */
+.combat-end {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    padding: 12px;
+    font-family: var(--f-head);
+    font-size: 10px;
+    line-height: 1.4;
+    color: var(--purple-deep);
+    text-transform: uppercase;
+    background: var(--panel-2);
+    border: 4px solid var(--border);
+    overflow-wrap: anywhere;
+}
+
+.combat-detail,
+.combat-why {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    min-width: 0;
+    padding: 16px;
+    background: var(--panel);
+    border: 4px solid var(--border);
+}
+
+.combat-detail {
+    display: grid;
+    box-shadow: 4px 4px 0 var(--hard);
+}
+
+.combat-panel {
+    grid-area: 1 / 1;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    min-width: 0;
+    visibility: hidden;
+}
+
+.combat-panel.is-on {
+    visibility: visible;
+}
+
+.combat-why {
+    background: var(--panel-2);
+}
+
+/* two columns: the text side a little wider, and its last block grows so both columns end on one line */
+@media (min-width: 769px) {
+    .combat-cols {
+        grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+        align-items: stretch;
+    }
+
+    .combat-cols .combat-why {
+        flex: 1;
+    }
+}
+
+.combat-why-text {
+    margin: 0;
+    font-family: var(--f-reading);
+    font-size: 15px;
+    line-height: 1.5;
+    color: var(--ink);
+}
+
+.dev-pairs {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin: 0;
+}
+
+.dev-pair dd {
+    margin-top: 4px;
+    font-family: var(--f-reading);
+    font-size: 15px;
+    line-height: 1.5;
+    color: var(--ink);
+}
+
+/* -- scroll (Revelation) -- */
+.scroll-paper {
+    position: relative;
+    margin: 12px 8px;
+    padding: 16px;
+    background: var(--panel);
+    border-left: 4px solid var(--border);
+    border-right: 4px solid var(--border);
+}
+
+/* the two rods: bold purple pixel bars, a little wider than the paper */
+.scroll-paper::before,
+.scroll-paper::after {
+    content: '';
+    position: absolute;
+    left: -8px;
+    right: -8px;
+    height: 12px;
+    background: var(--purple-deep);
+    border: 4px solid var(--purple);
+}
+
+.scroll-paper::before {
+    top: -12px;
+}
+
+.scroll-paper::after {
+    bottom: -12px;
+}
+
+.scroll-paper > .dev-label {
+    margin: 8px 0 16px;
+}
+
+/* the narrative kit: one white pixel "file" per designed item, folded corner in pink */
+.kit-files {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.kit-file {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 12px 16px;
+    background: var(--panel);
+    border: 4px solid var(--border);
+    box-shadow: 4px 4px 0 var(--hard);
+}
+
+/* folded corner: ::before blanks the corner (paper colour), ::after is the fold -- purple edges on its
+   left and bottom, pink lower-left half, upper-right half left open */
+.kit-file::before,
+.kit-file::after {
+    content: '';
+    position: absolute;
+    top: -4px;
+    right: -4px;
+    width: 28px;
+    height: 28px;
+    box-sizing: border-box;
+}
+
+.kit-file::before {
+    right: -8px;
+    width: 32px; /* also blanks the 4px offset shadow beside the cut corner */
+    background: var(--panel);
+}
+
+.kit-file::after {
+    border-left: 4px solid var(--border);
+    border-bottom: 4px solid var(--border);
+    background: linear-gradient(to top right, var(--pink) 50%, transparent 50%);
+}
+
+.kit-file-title {
+    padding-right: 24px; /* clear of the folded corner */
+    font-family: var(--f-head);
+    font-size: 10px;
+    line-height: 1.6;
+    font-weight: normal;
+    color: var(--purple-deep);
+    text-transform: uppercase;
+}
+
+.kit-file-note {
+    margin: 0;
+    font-family: var(--f-body);
+    font-size: 18px;
+    line-height: 1.2;
+    color: var(--dim);
+}
+
+.kit-file-tags {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: 8px;
+}
+
+/* narrow: the device columns stack (above), the dex keeps 4 columns but smaller */
+@media (max-width: 768px) {
+    .dex-row {
+        grid-template-columns: 72px minmax(0, 1fr);
+    }
+
+    .dex-group {
+        padding: 4px;
+        font-size: 16px;
+    }
+
+    .dex-tile {
+        padding: 2px;
+    }
+
+    .dex-field {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 4px;
+    }
+
+    .combat-flow {
+        gap: 32px;
+    }
+
+    .combat-step + .combat-step::before {
+        left: -28px;
+        width: 16px;
+    }
+
+    .combat-step + .combat-step::after {
+        left: -12px;
+    }
+
+    .combat-node {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+        padding: 8px;
+    }
+
+    .dev-flow {
+        gap: 16px;
+    }
+
+    .dev-flow-step {
+        font-size: 16px;
+    }
+
+    .dev-flow-step + .dev-flow-step::before {
+        left: -16px;
+        width: 4px;
+    }
+
+    .dev-flow-step + .dev-flow-step::after {
+        left: -12px;
+    }
+}
+
+/* Chinese uses Zpix as the heading face: keep small labels legible */
+html[lang="zh"] .dev-label,
+html[lang="zh"] .dev-card-title,
+html[lang="zh"] .combat-node-name,
+html[lang="zh"] .combat-end,
+html[lang="zh"] .kit-file-title {
+    font-size: 14px;
+}
+
+html[lang="zh"] .dex-group,
+html[lang="zh"] .dev-flow-step,
+html[lang="zh"] .dev-note,
+html[lang="zh"] .dex-card-note,
+html[lang="zh"] .kit-file-note,
+html[lang="zh"] .dex-field dt,
+html[lang="zh"] .dev-pair dt {
+    font-size: 16px;
 }

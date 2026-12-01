@@ -23,21 +23,19 @@ document.addEventListener('DOMContentLoaded', function() {
             },
             features: {
                 en: [
-                    'Character-driven narrative with multiple endings',
-                    'Emotional choice system that affects relationship development',
-                    'Dystopian future setting with thought-provoking themes',
-                    'Unique AI perspective on human relationships'
+                    'Your choices affect the human\'s well-being and your relationship with them',
+                    'You run a ranch where humans are the "animals", developed with strategy into qualified goods',
+                    'Made in one week for the "Behind You" theme'
                 ],
                 zh: [
-                    '以角色为驱动的叙事，拥有多种结局',
-                    '影响关系发展的情感选择系统',
-                    '发人深省的反乌托邦未来设定',
-                    'AI视角下对人类关系的独特看法'
+                    '你的选择会影响人类的状态，以及你和他们的关系',
+                    '你经营一座以人类为「动物」的牧场，用策略把他们培养成合格的商品',
+                    '一周内为「在你身后」主题制作'
                 ]
             },
             technologies: {
-                en: ['Unity', 'C#', 'Ink Script', 'Procedural Animation'],
-                zh: ['Unity', 'C#', 'Ink脚本', '程序化动画']
+                en: ['Unity', 'C#'],
+                zh: ['Unity', 'C#']
             },
             links: [
                 {
@@ -76,7 +74,7 @@ document.addEventListener('DOMContentLoaded', function() {
             facts: [
                 { label: { en: 'Role', zh: '职位' }, value: { en: 'Main Designer · Team Lead', zh: '主设计师 · 队长' } },
                 { label: { en: 'Event', zh: '赛事' }, value: { en: 'Global Game Jam 2024', zh: '2024 全球游戏马拉松' } },
-                { label: { en: 'Timeframe', zh: '时间' }, value: { en: 'Two weekends', zh: '两周（周末开发）' } },
+                { label: { en: 'Timeframe', zh: '时间' }, value: { en: 'Two weeks (weekends)', zh: '两周（周末开发）' } },
                 { label: { en: 'Team', zh: '团队' }, value: { en: 'Small team · one artist', zh: '小团队 · 一名美术' } }
             ],
             challenge: {
@@ -98,30 +96,28 @@ document.addEventListener('DOMContentLoaded', function() {
                 ]
             },
             outcome: {
-                en: '🏆 Winner at Global Game Jam 2024. Playable build and demo video below.',
-                zh: '🏆 2024 全球游戏马拉松获奖作品。可玩版本与演示视频见下方链接。'
+                en: 'Winner at Global Game Jam 2024. Playable build and demo video below.',
+                zh: '2024 全球游戏马拉松获奖作品。可玩版本与演示视频见下方链接。'
             },
             description: {
-                en: 'Dialogue-based party game where players create humorous videos by editing interviews. 2024 Global Game Jam Winner. Players take turns being the interviewer and interviewee, with the goal of creating the most entertaining or absurd edited interview by selecting and rearranging dialogue snippets.\n\nIn this game, you play as a video editor. By editing the collected conversations, you create a video that makes people laugh out loud. Do your best to bring joy to the audience and make them laugh!\n\nReflection: The overall production time for this game was two weeks. Since I was also responsible for designing and planning two other game projects and continuing my studies, we mostly worked on the game during weekends and free time. The theme of this Game Jam was "Make Me Laugh," with a gameplay duration of around one minute. Since most of us had no experience making comedy games, we tried to interpret the theme from directions we were familiar with.\n\nAt the beginning of the game\'s production, I proposed three different ideas, interpreting the theme from three different angles: content, character traits, and gameplay. We ultimately adopted the gameplay direction, where the player needs to make others laugh. During our discussions, I thought of using montage editing techniques to swap responses, turning normal content into nonsensical, funny game content. Additionally, considering we only had one artist on the team, we needed to minimize art demands. I designed the player\'s role as an editor, with everything completed within the game\'s editing software, reducing the need for frequent scene changes.',
-                zh: '基于对话的派对游戏，玩家通过编辑采访创建幽默视频。2024年全球游戏马拉松获奖作品。玩家轮流担任采访者和受访者，通过选择和重新排列对话片段来创建最有趣或荒谬的编辑采访。\n\n在这个游戏中，你扮演一名视频编辑。通过编辑收集到的对话，你创建一个让人们开怀大笑的视频。尽你所能为观众带来欢乐，让他们笑起来！\n\n反思：这个游戏的总制作时间为两周。由于我还负责设计和规划另外两个游戏项目并继续学习，我们主要在周末和空闲时间制作游戏。这次游戏马拉松的主题是"让我笑"，游戏时长约一分钟。由于我们大多数人都没有制作喜剧游戏的经验，我们尝试从熟悉的方向解释主题。\n\n在游戏制作初期，我提出了三种不同的想法，从三个不同角度解释主题：内容、角色特征和游戏玩法。我们最终采用了游戏玩法方向，玩家需要让其他人笑。在讨论过程中，我想到使用蒙太奇编辑技术来交换回答，将正常内容变成荒谬有趣的游戏内容。此外，考虑到团队中只有一名艺术家，我们需要最小化艺术需求。我将玩家的角色设计为编辑，所有内容都在游戏的编辑软件中完成，减少了频繁场景变化的需要。'
+                en: 'Dialogue-based party game where players create humorous videos by editing interviews. 2024 Global Game Jam Winner. Players take turns being the interviewer and interviewee, with the goal of creating the most entertaining or absurd edited interview by selecting and rearranging dialogue snippets.\n\nIn this game, you play as a video editor. By editing the collected conversations, you create a video that makes people laugh out loud.\n\nReflection: The overall production time for this game was two weeks. Since I was also responsible for designing and planning two other game projects and continuing my studies, we mostly worked on the game during weekends and free time. The theme of this Game Jam was "Make Me Laugh," with a gameplay duration of around one minute. Since most of us had no experience making comedy games, we tried to interpret the theme from directions we were familiar with.\n\nAt the beginning of the game\'s production, I proposed three different ideas, interpreting the theme from three different angles: content, character traits, and gameplay. We ultimately adopted the gameplay direction, where the player needs to make others laugh. During our discussions, I thought of using montage editing techniques to swap responses, turning normal content into nonsensical, funny game content. Additionally, considering we only had one artist on the team, we needed to minimize art demands. I designed the player\'s role as an editor, with everything completed within the game\'s editing software, reducing the need for frequent scene changes.',
+                zh: '基于对话的派对游戏，玩家通过编辑采访创建幽默视频。2024年全球游戏马拉松获奖作品。玩家轮流担任采访者和受访者，通过选择和重新排列对话片段来创建最有趣或荒谬的编辑采访。\n\n在这个游戏中，你扮演一名视频编辑。通过编辑收集到的对话，你创建一个让人们开怀大笑的视频。\n\n反思：这个游戏的总制作时间为两周。由于我还负责设计和规划另外两个游戏项目并继续学习，我们主要在周末和空闲时间制作游戏。这次游戏马拉松的主题是"让我笑"，游戏时长约一分钟。由于我们大多数人都没有制作喜剧游戏的经验，我们尝试从熟悉的方向解释主题。\n\n在游戏制作初期，我提出了三种不同的想法，从三个不同角度解释主题：内容、角色特征和游戏玩法。我们最终采用了游戏玩法方向，玩家需要让其他人笑。在讨论过程中，我想到使用蒙太奇编辑技术来交换回答，将正常内容变成荒谬有趣的游戏内容。此外，考虑到团队中只有一名艺术家，我们需要最小化艺术需求。我将玩家的角色设计为编辑，所有内容都在游戏的编辑软件中完成，减少了频繁场景变化的需要。'
             },
             features: {
                 en: [
-                    'Multiplayer party game for 3-8 players',
-                    'Intuitive dialogue editing system',
-                    'Voting mechanism for best edited interviews',
-                    'Hilarious results that can be shared on social media'
+                    'Players take turns as interviewer and interviewee',
+                    'Swap interview answers to cut ordinary lines into absurd videos',
+                    'One-minute rounds'
                 ],
                 zh: [
-                    '适合3-8名玩家的多人派对游戏',
-                    '直观的对话编辑系统',
-                    '为最佳编辑采访投票的机制',
-                    '可以在社交媒体上分享的搞笑结果'
+                    '玩家轮流当采访者和受访者',
+                    '交换采访回答，把正常对话剪成荒谬的视频',
+                    '一分钟一局'
                 ]
             },
             technologies: {
-                en: ['Unity', 'C#', 'Photon Networking', 'Video Processing'],
-                zh: ['Unity', 'C#', 'Photon网络', '视频处理']
+                en: ['Unity', 'C#'],
+                zh: ['Unity', 'C#']
             },
             links: [
                 {
@@ -166,28 +162,24 @@ document.addEventListener('DOMContentLoaded', function() {
             image: 'assets/img/party-paidui.jpg',
             gallery: ['assets/img/party-paidui.jpg'],
             description: {
-                en: 'A chaotic and fun party management game where players must organize the ultimate party while dealing with unexpected events and demanding guests. Balance resources, manage the queue, and ensure everyone has a good time in this fast-paced simulation game.',
-                zh: '一款混乱而有趣的派对管理游戏，玩家必须在应对意外事件和要求苛刻的客人的同时组织终极派对。在这款快节奏的模拟游戏中，平衡资源，管理队列，确保每个人都玩得开心。如果无法点开itch.io的链接，可以点击最后的下载按钮。'
+                en: 'A party management game. You organize the party, deal with unexpected events and demanding guests, balance resources and manage the queue.',
+                zh: '一款派对管理游戏。你要组织派对，应对意外事件和要求苛刻的客人，平衡资源并管理队列。如果无法点开itch.io的链接，可以点击最后的下载按钮。'
             },
             features: {
                 en: [
-                    'Dynamic party management simulation',
-                    'Resource balancing and guest satisfaction mechanics',
-                    'Random events and challenges',
-                    'Unlockable party themes and decorations',
-                    'Multiple difficulty levels'
+                    'Party management simulation',
+                    'Balance resources and manage the queue',
+                    'Unexpected events and demanding guests'
                 ],
                 zh: [
-                    '动态派对管理模拟',
-                    '资源平衡和客人满意度机制',
-                    '随机事件和挑战',
-                    '可解锁的派对主题和装饰',
-                    '多种难度级别'
+                    '派对管理模拟',
+                    '平衡资源、管理队列',
+                    '意外事件和要求苛刻的客人'
                 ]
             },
             technologies: {
-                en: ['Unity', 'C#', 'AI Behavior Systems', 'Procedural Generation'],
-                zh: ['Unity', 'C#', 'AI行为系统', '程序化生成']
+                en: ['Unity', 'C#'],
+                zh: ['Unity', 'C#']
             },
             links: [
                 {
@@ -232,28 +224,24 @@ document.addEventListener('DOMContentLoaded', function() {
             image: 'assets/img/back-home.jpg',
             gallery: ['assets/img/back-home.jpg'],
             description: {
-                en: 'Back Home is a life sim where a girl collects daily items with limited money. Your choices shape relationships and unlock multiple endings. Navigate through daily life challenges, manage your budget, and build meaningful connections with other characters in this heartwarming simulation game.',
-                zh: '《回家》是一款生活模拟游戏，女孩在有限的金钱下收集日常物品。你的选择塑造关系并解锁多种结局。在这款温馨的模拟游戏中，应对日常生活挑战，管理预算，与其他角色建立有意义的联系。'
+                en: 'Back Home is a life sim where a girl collects daily items with limited money. Your choices shape her relationships with other characters and unlock multiple endings.',
+                zh: '《回家》是一款生活模拟游戏，女孩在有限的金钱下收集日常物品。你的选择会影响她与其他角色的关系，并解锁多种结局。'
             },
             features: {
                 en: [
-                    'Immersive life simulation gameplay',
-                    'Meaningful choices with lasting consequences',
-                    'Relationship building with multiple characters',
-                    'Economic management and budgeting',
-                    'Multiple story paths and endings'
+                    'Collect daily items with a limited budget',
+                    'Choices shape relationships with other characters',
+                    'Multiple endings'
                 ],
                 zh: [
-                    '沉浸式生活模拟游戏玩法',
-                    '有持久影响的有意义选择',
-                    '与多个角色建立关系',
-                    '经济管理和预算',
-                    '多条故事路径和结局'
+                    '在有限的预算内收集日常物品',
+                    '选择会影响与其他角色的关系',
+                    '多种结局'
                 ]
             },
             technologies: {
-                en: ['Unity', 'C#', 'Dialogue System', 'State Machine'],
-                zh: ['Unity', 'C#', '对话系统', '状态机']
+                en: ['Unity', 'C#'],
+                zh: ['Unity', 'C#']
             },
             links: [
                 {
@@ -298,28 +286,24 @@ document.addEventListener('DOMContentLoaded', function() {
             image: 'assets/img/dorm-unpacking.jpg',
             gallery: ['assets/img/dorm-unpacking.jpg'],
             description: {
-                en: 'Dorm Unpacking is a cozy puzzle game where you unpack and place items in a dorm room to earn points based on thoughtful organization. Create a comfortable living space while solving spatial puzzles and discovering the story of the room\'s occupant through their possessions.',
-                zh: '《宿舍整理》是一款舒适的解谜游戏，玩家在宿舍中拆包并放置物品，根据周到的组织获得积分。在解决空间谜题的同时创造舒适的生活空间，并通过房间占用者的物品发现他们的故事。'
+                en: 'Dorm Unpacking is a puzzle game where you unpack and place items in a dorm room and earn points for how thoughtfully you organize them. Along the way you piece together the story of the room\'s occupant from their possessions.',
+                zh: '《宿舍整理》是一款解谜游戏：你在宿舍里拆包、摆放物品，摆得越周到得分越高；同时从房间主人的物品里拼出他的故事。'
             },
             features: {
                 en: [
-                    'Relaxing unpacking and organization gameplay',
-                    'Spatial puzzle solving',
-                    'Narrative discovery through personal items',
-                    'Customization options for the dorm room',
-                    'Scoring system based on organization efficiency'
+                    'Unpack and place items in a dorm room',
+                    'Score based on how thoughtfully items are organized',
+                    'Learn about the occupant through their possessions'
                 ],
                 zh: [
-                    '轻松的拆包和组织游戏玩法',
-                    '空间谜题解决',
-                    '通过个人物品发现叙事',
-                    '宿舍房间的自定义选项',
-                    '基于组织效率的评分系统'
+                    '在宿舍里拆包、摆放物品',
+                    '按摆放是否周到计分',
+                    '通过个人物品了解房间主人'
                 ]
             },
             technologies: {
-                en: ['Unity', 'C#', 'Physics System', 'Inventory Management'],
-                zh: ['Unity', 'C#', '物理系统', '库存管理']
+                en: ['Unity', 'C#'],
+                zh: ['Unity', 'C#']
             },
             links: [
                 {
@@ -356,28 +340,24 @@ document.addEventListener('DOMContentLoaded', function() {
             image: 'assets/img/zombie-juice.jpg',
             gallery: ['assets/img/zombie-juice.jpg'],
             description: {
-                en: 'Match-3 board game with day/night cycle mechanics. Run a smoothie shop serving both humans and zombies. During the day, create refreshing smoothies for human customers, but at night, concoct special brain-flavored juices for your undead clientele. Balance your recipes and manage your inventory in this unique twist on match-3 gameplay.\n\nIn 2025, a zombie virus infected Earth, and humans and zombies went to war. After many years of conflict, humans and zombies finally found a way to coexist peacefully, and both were looking for delicious food. Welcome to Zomba Juice, a restaurant that serves tasty smoothies to both zombies and humans! Swap and match smoothie ingredients to fulfill human orders during the day and zombie orders at night. What? The zombies want brains in their smoothies? That\'s right! You can use poison to kill your human customers during the day to harvest their brains for the night shift when you serve the zombies delicious smoothies.\n\nReflection: This was my final game project for the game design course. It is a game based on the match-three mechanics, designed to adapt and conceptualize gameplay. I was one of the main designers for the rules and logic. During the design process, we first determined the theme and background to be a juice and milkshake shop in a fantasy world. This decision was made because the four members of my team and I all enjoy simulation management games, and a match-three game, with its numerous different elements, can perfectly integrate with simulation management gameplay. To enrich the game content, we designed a day-night cycle system. This system allows players to have two different choices when facing customers, adding a strategic layer to the game. Players need to adjust their strategies to maintain the balance between day and night.',
-                zh: '带有昼夜循环机制的三消桌游。经营一家同时为人类和僵尸服务的冰沙店。白天，为人类顾客制作清爽的冰沙，但在晚上，为你的不死客户调制特殊的脑味果汁。在这种独特的三消游戏玩法中平衡你的配方并管理你的库存。\n\n2025年，僵尸病毒感染了地球，人类和僵尸开战。经过多年的冲突，人类和僵尸终于找到了和平共处的方式，双方都在寻找美味的食物。欢迎来到Zomba Juice，一家为僵尸和人类提供美味冰沙的餐厅！交换和匹配冰沙配料，白天满足人类订单，晚上满足僵尸订单。什么？僵尸想要脑子在他们的冰沙里？没错！你可以使用毒药在白天杀死人类顾客，收获他们的脑子，在夜班为僵尸提供美味的冰沙。\n\n反思：这是我游戏设计课程的最终游戏项目。它是一个基于三消机制的游戏，旨在适应和概念化游戏玩法。我是规则和逻辑的主要设计师之一。在设计过程中，我们首先确定主题和背景为奇幻世界中的果汁和奶昔店。之所以做出这个决定，是因为我和我的四位团队成员都喜欢模拟管理游戏，而三消游戏，凭借其众多不同元素，可以完美地与模拟管理游戏玩法结合。为了丰富游戏内容，我们设计了昼夜循环系统。这个系统允许玩家在面对顾客时有两种不同的选择，为游戏增加了战略层面。玩家需要调整策略，保持昼夜之间的平衡。'
+                en: 'Match-3 board game with day/night cycle mechanics. Run a smoothie shop serving both humans and zombies. During the day, create refreshing smoothies for human customers, but at night, concoct special brain-flavored juices for your undead clientele. Balance your recipes and manage your inventory.\n\nIn 2025, a zombie virus infected Earth, and humans and zombies went to war. After many years of conflict, humans and zombies finally found a way to coexist peacefully, and both were looking for delicious food. Welcome to Zomba Juice, a restaurant that serves tasty smoothies to both zombies and humans! Swap and match smoothie ingredients to fulfill human orders during the day and zombie orders at night. What? The zombies want brains in their smoothies? That\'s right! You can use poison to kill your human customers during the day to harvest their brains for the night shift when you serve the zombies delicious smoothies.\n\nReflection: This was my final game project for the game design course. It is a game based on the match-three mechanics, designed to adapt and conceptualize gameplay. I was one of the main designers for the rules and logic. During the design process, we first determined the theme and background to be a juice and milkshake shop in a fantasy world. This decision was made because the four members of my team and I all enjoy simulation management games, and a match-three game, with its numerous different elements, can perfectly integrate with simulation management gameplay. To enrich the game content, we designed a day-night cycle system. This system allows players to have two different choices when facing customers, adding a strategic layer to the game. Players need to adjust their strategies to maintain the balance between day and night.',
+                zh: '带有昼夜循环机制的三消桌游。经营一家同时为人类和僵尸服务的冰沙店。白天，为人类顾客制作清爽的冰沙，但在晚上，为你的不死客户调制特殊的脑味果汁。平衡你的配方并管理你的库存。\n\n2025年，僵尸病毒感染了地球，人类和僵尸开战。经过多年的冲突，人类和僵尸终于找到了和平共处的方式，双方都在寻找美味的食物。欢迎来到Zomba Juice，一家为僵尸和人类提供美味冰沙的餐厅！交换和匹配冰沙配料，白天满足人类订单，晚上满足僵尸订单。什么？僵尸想要脑子在他们的冰沙里？没错！你可以使用毒药在白天杀死人类顾客，收获他们的脑子，在夜班为僵尸提供美味的冰沙。\n\n反思：这是我游戏设计课程的最终游戏项目。它是一个基于三消机制的游戏，旨在适应和概念化游戏玩法。我是规则和逻辑的主要设计师之一。在设计过程中，我们首先确定主题和背景为奇幻世界中的果汁和奶昔店。之所以做出这个决定，是因为我和我的四位团队成员都喜欢模拟管理游戏，而三消游戏，凭借其众多不同元素，可以完美地与模拟管理游戏玩法结合。为了丰富游戏内容，我们设计了昼夜循环系统。这个系统允许玩家在面对顾客时有两种不同的选择，为游戏增加了战略层面。玩家需要调整策略，保持昼夜之间的平衡。'
             },
             features: {
                 en: [
-                    'Unique day/night cycle affecting gameplay',
-                    'Match-3 mechanics with strategic depth',
-                    'Resource management and recipe creation',
-                    'Competitive multiplayer for 2-4 players',
-                    'Thematic zombie apocalypse setting with humor'
+                    'Day/night cycle: serve humans by day and zombies at night',
+                    'Swap and match smoothie ingredients to fill orders',
+                    'Manage recipes and inventory'
                 ],
                 zh: [
-                    '影响游戏玩法的独特昼夜循环',
-                    '具有战略深度的三消机制',
-                    '资源管理和配方创建',
-                    '适合2-4名玩家的竞争性多人游戏',
-                    '带有幽默的主题僵尸启示录设定'
+                    '昼夜循环：白天服务人类，晚上服务僵尸',
+                    '交换并匹配冰沙配料来完成订单',
+                    '管理配方和库存'
                 ]
             },
             technologies: {
-                en: ['Physical Board Game', 'Card Design', 'Game Balance', 'Rule System'],
-                zh: ['实体桌游', '卡牌设计', '游戏平衡', '规则系统']
+                en: ['Physical board game', 'Rule system', 'Recipe and inventory balance'],
+                zh: ['实体桌游', '规则系统', '配方与库存平衡']
             },
             links: [
                 {
@@ -406,28 +386,24 @@ document.addEventListener('DOMContentLoaded', function() {
             image: 'assets/img/beneath-ruins.jpg',
             gallery: ['assets/img/beneath-ruins.jpg'],
             description: {
-                en: 'Post-apocalyptic survival board game with resource management. Survive in a harsh environment after a catastrophic event. Players must explore the ruins of civilization, gather scarce resources, build shelters, and form alliances or rivalries with other survivors. Every decision could mean the difference between life and death in this tense survival experience.\n\nA catastrophe destroyed the city, leaving it in ruins. Several people are trapped in the buildings, and they must survive in the harsh environment. Food, water, medical supplies, weapons, and equipment—each is crucial for their survival.\n\nReflection: This was an independent project where I had to create an entire board game by myself. Prior to this, I had never made a complete board game, so I encountered some challenges in choosing materials and production methods. Eventually, I decided on a card game, with the primary gameplay focusing on resource management and survival. The creation of the game cards took some time because they needed to be shuffled and used frequently. It was best to choose professional card stock, which meant I couldn\'t simply cut and print the cards directly to make them.',
-                zh: '后启示录生存桌游，具有资源管理元素。在灾难性事件后的恶劣环境中生存。玩家必须探索文明的废墟，收集稀缺资源，建造庇护所，并与其他幸存者形成联盟或竞争关系。在这种紧张的生存体验中，每个决定都可能意味着生死之差。\n\n一场灾难摧毁了城市，只留下废墟。几个人被困在建筑物中，他们必须在恶劣的环境中生存。食物、水、医疗用品、武器和装备——每一样都对他们的生存至关重要。\n\n反思：这是一个独立项目，我必须自己创建一个完整的桌游。在此之前，我从未制作过完整的桌游，所以在选择材料和制作方法方面遇到了一些挑战。最终，我决定做一个卡牌游戏，主要游戏玩法集中在资源管理和生存上。游戏卡牌的制作花了一些时间，因为它们需要经常洗牌和使用。最好选择专业的卡片纸，这意味着我不能简单地直接剪切和打印卡片来制作它们。'
+                en: 'Post-apocalyptic survival board game with resource management. Survive in a harsh environment after a catastrophic event. Players must explore the ruins of civilization, gather scarce resources, build shelters, and form alliances or rivalries with other survivors.\n\nA catastrophe destroyed the city, leaving it in ruins. Several people are trapped in the buildings, and they must survive in the harsh environment. Food, water, medical supplies, weapons, and equipment—each is crucial for their survival.\n\nReflection: This was my first complete board game, and I made all of it myself. I settled on a card game about resource management and survival. Cards get shuffled constantly, so I had to use professional card stock instead of cutting and printing them myself.',
+                zh: '后启示录生存桌游，具有资源管理元素。在灾难性事件后的恶劣环境中生存。玩家必须探索文明的废墟，收集稀缺资源，建造庇护所，并与其他幸存者形成联盟或竞争关系。\n\n一场灾难摧毁了城市，只留下废墟。几个人被困在建筑物中，他们必须在恶劣的环境中生存。食物、水、医疗用品、武器和装备——每一样都对他们的生存至关重要。\n\n反思：这是我第一次独立做完整的桌游。我最终做成了一款以资源管理和生存为主的卡牌游戏。卡牌需要反复洗牌，所以不能自己剪裁打印，要用专业卡纸。'
             },
             features: {
                 en: [
-                    'Immersive post-apocalyptic setting',
-                    'Complex resource management and survival mechanics',
-                    'Dynamic map exploration and discovery',
-                    'Character development and skill progression',
-                    'Cooperative and competitive gameplay elements'
+                    'Post-apocalyptic survival card game',
+                    'Resource management: food, water, medical supplies, weapons, equipment',
+                    'Players form alliances or rivalries with other survivors'
                 ],
                 zh: [
-                    '身临其境的后启示录设定',
-                    '复杂的资源管理和生存机制',
-                    '动态地图探索和发现',
-                    '角色发展和技能进阶',
-                    '合作和竞争游戏元素'
+                    '后启示录生存卡牌游戏',
+                    '资源管理：食物、水、医疗用品、武器、装备',
+                    '玩家与其他幸存者结成联盟或对立'
                 ]
             },
             technologies: {
-                en: ['Physical Board Game', 'Modular Board Design', 'Card System', 'Dice Mechanics'],
-                zh: ['实体桌游', '模块化板设计', '卡牌系统', '骰子机制']
+                en: ['Physical card game', 'Card system'],
+                zh: ['实体卡牌游戏', '卡牌系统']
             },
             links: [
                 {
@@ -456,28 +432,24 @@ document.addEventListener('DOMContentLoaded', function() {
             image: 'assets/img/wallet-war.jpg',
             gallery: ['assets/img/wallet-war.jpg'],
             description: {
-                en: 'Card game about managing finances and competing for wallet space. Adapted from the classic board game "Love Letter". Players strategically play cards representing different financial instruments and expenses, trying to optimize their wallet while sabotaging opponents\' financial plans. A quick-to-learn but deep game of financial strategy and bluffing.\n\nThe story takes place in modern society. A girl studying in a big city has her own wallet, but its capacity is limited. Meanwhile, various expenses are competing for space in her wallet, each aiming to get as much money from it as possible. And so, the wallet wars begin.\n\nReflection: This project is mainly an adaptation of the classic board game "Love Letter." Players can easily play a round by drawing and using cards. During the design process, I realized that it was not only necessary to adapt the concept and background but also to ensure that the functionality of the cards matched well with the game\'s concept, greatly affecting the game\'s playability. This gave me a small insight, even though I usually don\'t enjoy adaptations.',
-                zh: '关于管理财务和争夺钱包空间的卡牌游戏。改编自经典桌游《情书》。玩家战略性地打出代表不同金融工具和支出的卡牌，试图优化自己的钱包，同时破坏对手的财务计划。一款易学但深度的金融策略和虚张声势游戏。\n\n故事发生在现代社会。一个在大城市学习的女孩有自己的钱包，但其容量有限。同时，各种支出正在争夺她钱包中的空间，每种支出都旨在从中获取尽可能多的钱。于是，钱包战争开始了。\n\n反思：这个项目主要是对经典桌游《情书》的改编。玩家可以通过抽牌和使用牌轻松地玩一轮。在设计过程中，我意识到不仅需要改编概念和背景，还需要确保卡牌的功能与游戏概念很好地匹配，这极大地影响了游戏的可玩性。这给了我一个小启示，尽管我通常不喜欢改编作品。'
+                en: 'Card game about managing finances and competing for wallet space. Adapted from the classic board game "Love Letter". Players strategically play cards representing different financial instruments and expenses, trying to optimize their wallet while sabotaging opponents\' financial plans.\n\nThe story takes place in modern society. A girl studying in a big city has her own wallet, but its capacity is limited. Meanwhile, various expenses are competing for space in her wallet, each aiming to get as much money from it as possible. And so, the wallet wars begin.\n\nReflection: This project is mainly an adaptation of the classic board game "Love Letter." Players can easily play a round by drawing and using cards. During the design process, I realized that it was not only necessary to adapt the concept and background but also to ensure that the functionality of the cards matched well with the game\'s concept, greatly affecting the game\'s playability.',
+                zh: '关于管理财务和争夺钱包空间的卡牌游戏。改编自经典桌游《情书》。玩家战略性地打出代表不同金融工具和支出的卡牌，试图优化自己的钱包，同时破坏对手的财务计划。\n\n故事发生在现代社会。一个在大城市学习的女孩有自己的钱包，但其容量有限。同时，各种支出正在争夺她钱包中的空间，每种支出都旨在从中获取尽可能多的钱。于是，钱包战争开始了。\n\n反思：这个项目主要是对经典桌游《情书》的改编。玩家可以通过抽牌和使用牌轻松地玩一轮。在设计过程中，我意识到不仅需要改编概念和背景，还需要确保卡牌的功能与游戏概念很好地匹配，这极大地影响了游戏的可玩性。'
             },
             features: {
                 en: [
-                    'Fast-paced card game with financial theme',
-                    'Strategic decision making with limited information',
-                    'Bluffing and deduction mechanics',
-                    'Accessible rules with significant depth',
-                    'Quick setup and play time (15-30 minutes)'
+                    'Card game adapted from "Love Letter"',
+                    'Cards stand for financial instruments and expenses competing for wallet space',
+                    'Bluffing and deduction'
                 ],
                 zh: [
-                    '以金融为主题的快节奏卡牌游戏',
-                    '有限信息下的战略决策',
-                    '虚张声势和推理机制',
-                    '易于理解的规则但具有显著深度',
-                    '快速设置和游戏时间（15-30分钟）'
+                    '改编自《情书》的卡牌游戏',
+                    '卡牌代表争夺钱包空间的金融工具和支出',
+                    '虚张声势与推理'
                 ]
             },
             technologies: {
-                en: ['Card Game Design', 'Game Balance', 'Probability Analysis', 'Graphic Design'],
-                zh: ['卡牌游戏设计', '游戏平衡', '概率分析', '图形设计']
+                en: ['Card game design', 'Game balance'],
+                zh: ['卡牌游戏设计', '游戏平衡']
             },
             links: []
         },
@@ -497,24 +469,8 @@ document.addEventListener('DOMContentLoaded', function() {
             image: 'assets/img/princess-lianan.jpg',
             gallery: ['assets/img/princess-lianan.jpg'],
             description: {
-                en: 'Fantasy RPG adventure with princess protagonist. Features turn-based combat and multiple endings based on player choices. Play as Princess Lianan, who must embark on a journey to save her kingdom from a mysterious curse. Along the way, she\'ll encounter allies and enemies, develop her magical abilities, and make choices that determine the fate of her realm.\n\nReflection: This was one of my earlier game development projects, where I explored narrative-driven gameplay and character development. I wanted to create a traditional RPG experience but with a focus on meaningful player choices that would significantly impact the story and ending. The princess protagonist was designed to subvert typical damsel-in-distress tropes, instead being a proactive character who takes charge of her own destiny.',
-                zh: '以公主为主角的奇幻RPG冒险。具有回合制战斗和基于玩家选择的多种结局。扮演莲安公主，她必须踏上旅程拯救她的王国免受神秘诅咒。在途中，她将遇到盟友和敌人，发展她的魔法能力，并做出决定她领域命运的选择。\n\n反思：这是我早期的游戏开发项目之一，我在其中探索了叙事驱动的游戏玩法和角色发展。我想创造一种传统的RPG体验，但注重有意义的玩家选择，这些选择会显著影响故事和结局。公主主角的设计是为了颠覆典型的落难少女形象，而是一个主动掌控自己命运的角色。'
-            },
-            features: {
-                en: [
-                    'Rich narrative with branching storylines',
-                    'Turn-based combat system with strategic depth',
-                    'Character progression and skill development',
-                    'Meaningful choices affecting the game world',
-                    'Multiple endings based on player decisions'
-                ],
-                zh: [
-                    '丰富的叙事与分支故事线',
-                    '具有战略深度的回合制战斗系统',
-                    '角色进阶和技能发展',
-                    '影响游戏世界的有意义选择',
-                    '基于玩家决策的多种结局'
-                ]
+                en: 'Fantasy RPG adventure with princess protagonist. Features turn-based combat and multiple endings based on player choices. Play as Princess Lianan, who must embark on a journey to save her kingdom from a mysterious curse. Along the way, she\'ll encounter allies and enemies, develop her magical abilities, and make choices that determine the fate of her realm.',
+                zh: '以公主为主角的奇幻RPG冒险。具有回合制战斗和基于玩家选择的多种结局。扮演莲安公主，她必须踏上旅程拯救她的王国免受神秘诅咒。在途中，她将遇到盟友和敌人，发展她的魔法能力，并做出决定她领域命运的选择。'
             },
             technologies: {
                 en: ['RPG Maker', 'JavaScript', 'Custom Battle System', 'Narrative Design'],
@@ -547,24 +503,8 @@ document.addEventListener('DOMContentLoaded', function() {
             image: 'assets/img/above-fountain.jpg',
             gallery: ['assets/img/above-fountain.jpg'],
             description: {
-                en: 'First-person narrative puzzle game where players explore surreal worlds. Features mind-bending puzzles and non-linear exploration. Journey through a series of interconnected dreamlike environments, each centered around a mysterious fountain. Solve environmental puzzles that challenge your perception and uncover the story of how these surreal worlds came to be.\n\nReflection: This project was inspired by my fascination with surrealist art and non-linear storytelling. I wanted to create an experience where the environment itself tells a story, and where players could piece together the narrative through exploration and puzzle-solving. The central motif of the fountain serves as both a visual anchor and a metaphorical element, representing the source of creativity and imagination that flows through the game\'s various dreamscapes.',
-                zh: '第一人称叙事解谜游戏，玩家探索超现实世界。具有令人费解的谜题和非线性探索。穿越一系列相互连接的梦幻般环境，每个环境都以一个神秘的喷泉为中心。解决挑战你认知的环境谜题，揭示这些超现实世界如何形成的故事。\n\n反思：这个项目受到我对超现实主义艺术和非线性叙事的迷恋的启发。我想创造一种环境本身讲述故事的体验，玩家可以通过探索和解谜来拼凑叙事。喷泉的中心主题既是视觉锚点，也是一个隐喻元素，代表流经游戏各种梦境的创造力和想象力的源泉。'
-            },
-            features: {
-                en: [
-                    'Surreal, visually striking environments',
-                    'Mind-bending environmental puzzles',
-                    'Non-linear exploration and discovery',
-                    'Atmospheric storytelling through the environment',
-                    'Multiple interpretations of the narrative'
-                ],
-                zh: [
-                    '超现实，视觉冲击力强的环境',
-                    '令人费解的环境谜题',
-                    '非线性探索和发现',
-                    '通过环境进行的氛围叙事',
-                    '对叙事的多种解释'
-                ]
+                en: 'First-person narrative puzzle game where players explore surreal worlds. Features mind-bending puzzles and non-linear exploration. Journey through a series of interconnected dreamlike environments, each centered around a mysterious fountain. Solve environmental puzzles that challenge your perception and uncover the story of how these surreal worlds came to be.',
+                zh: '第一人称叙事解谜游戏，玩家探索超现实世界。具有令人费解的谜题和非线性探索。穿越一系列相互连接的梦幻般环境，每个环境都以一个神秘的喷泉为中心。解决挑战你认知的环境谜题，揭示这些超现实世界如何形成的故事。'
             },
             technologies: {
                 en: ['Unity', 'C#', 'Shader Programming', 'Environmental Storytelling'],
@@ -597,24 +537,8 @@ document.addEventListener('DOMContentLoaded', function() {
             image: 'assets/img/silent-majority.jpg',
             gallery: ['assets/img/silent-majority.jpg'],
             description: {
-                en: 'Social experiment visual novel exploring cyber violence and online mob mentality. Features moral dilemmas with no clear right answers. Experience the story from multiple perspectives as you navigate the aftermath of a viral social media incident. Your choices will influence public opinion, affect the lives of those involved, and reveal the complexities of online interactions.\n\nReflection: This project was born from my observations of how social media can amplify both positive and negative aspects of human interaction. I wanted to create a game that didn\'t preach or provide easy answers, but instead put players in difficult situations where they could experience the nuanced reality of online discourse and mob mentality. By allowing players to experience the story from multiple perspectives, I aimed to foster empathy and critical thinking about how we engage with others in digital spaces.',
-                zh: '探索网络暴力和在线群体心理的社会实验视觉小说。具有没有明确正确答案的道德困境。当你应对病毒式社交媒体事件的后果时，从多个角度体验故事。你的选择将影响公众舆论，影响相关人员的生活，并揭示在线互动的复杂性。\n\n反思：这个项目源于我对社交媒体如何放大人类互动的积极和消极方面的观察。我想创造一个不说教或提供简单答案的游戏，而是将玩家置于困难的情境中，让他们体验在线话语和群体心理的细微现实。通过允许玩家从多个角度体验故事，我旨在培养对我们如何在数字空间中与他人互动的同理心和批判性思考。'
-            },
-            features: {
-                en: [
-                    'Multiple character perspectives',
-                    'Branching narrative based on player choices',
-                    'Social media simulation elements',
-                    'Thought-provoking moral dilemmas',
-                    'Commentary on digital age social dynamics'
-                ],
-                zh: [
-                    '多角色视角',
-                    '基于玩家选择的分支叙事',
-                    '社交媒体模拟元素',
-                    '发人深省的道德困境',
-                    '对数字时代社会动态的评论'
-                ]
+                en: 'Social experiment visual novel exploring cyber violence and online mob mentality. Features moral dilemmas with no clear right answers. Experience the story from multiple perspectives as you navigate the aftermath of a viral social media incident. Your choices will influence public opinion, affect the lives of those involved, and reveal the complexities of online interactions.',
+                zh: '探索网络暴力和在线群体心理的社会实验视觉小说。具有没有明确正确答案的道德困境。当你应对病毒式社交媒体事件的后果时，从多个角度体验故事。你的选择将影响公众舆论，影响相关人员的生活，并揭示在线互动的复杂性。'
             },
             technologies: {
                 en: ['Visual Novel Engine', 'Narrative Design', 'Choice-Based Gameplay', 'Social Simulation'],
@@ -646,9 +570,67 @@ document.addEventListener('DOMContentLoaded', function() {
             },
             image: 'assets/img/petch.jpg',
             gallery: ['assets/img/petch.jpg'],
+            // Device: personality dex. Groups / codes are the standard 16 four-letter types. A card field row is
+            // rendered only when `cards[CODE][field]` exists (none yet, so the card shows card art + group + cardNote).
+            // cardNote restates designed[0] ("16 personality archetypes architected to drive builds and matchups").
+            // Stats are only the three facts already on this page (16 archetypes, 16-tile board, ~1,000 playtesters).
+            device: {
+                type: 'dex',
+                win: 'personality_dex.exe',
+                figure: 'assets/img/petch.jpg',
+                stats: [
+                    { value: '16', label: { en: 'ARCHETYPES', zh: '种性格原型' } },
+                    { value: '16', label: { en: 'TILE PVP BOARD', zh: '格 PvP 棋盘' } },
+                    { value: '~1,000', label: { en: 'PLAYTESTERS', zh: '名测试玩家' } }
+                ],
+                groups: [
+                    { key: 'nt', name: { en: 'Analysts', zh: '分析家' }, codes: ['INTJ', 'INTP', 'ENTJ', 'ENTP'] },
+                    { key: 'nf', name: { en: 'Diplomats', zh: '外交家' }, codes: ['INFJ', 'INFP', 'ENFJ', 'ENFP'] },
+                    { key: 'sj', name: { en: 'Sentinels', zh: '守护者' }, codes: ['ISTJ', 'ISFJ', 'ESTJ', 'ESFJ'] },
+                    { key: 'sp', name: { en: 'Explorers', zh: '探险家' }, codes: ['ISTP', 'ISFP', 'ESTP', 'ESFP'] }
+                ],
+                fields: [
+                    { key: 'archetype', label: { en: 'Archetype name', zh: '原型名' } },
+                    { key: 'trait', label: { en: 'Trait', zh: '特质' } },
+                    { key: 'pairs', label: { en: 'Pairs well with', zh: '适合搭配' } }
+                ],
+                cards: {}, // e.g. INTJ: { archetype: { en, zh }, trait: { en, zh }, pairs: { en, zh } }
+                cardNote: {
+                    en: 'One of the 16 personality archetypes that drive builds and matchups.',
+                    zh: '16 种性格原型之一，驱动构筑与对位。'
+                },
+                // from `designed` + `tradeoff`: builds stay at trait pairs, the match-style board carries the depth
+                flow: [
+                    { en: 'Personality test', zh: '性格测试' },
+                    { en: 'Archetype', zh: '性格原型' },
+                    { en: 'Trait-pair build', zh: '性格配对构筑' },
+                    { en: '16-tile PvP board', zh: '16 格 PvP 棋盘' }
+                ],
+                // Petch's own art, one head icon (grid tile) + one archetype card per code
+                art: {
+                    INTJ: { head: 'assets/img/petch/head-intj.png', card: 'assets/img/petch/card-intj.jpg' },
+                    INTP: { head: 'assets/img/petch/head-intp.png', card: 'assets/img/petch/card-intp.jpg' },
+                    ENTJ: { head: 'assets/img/petch/head-entj.png', card: 'assets/img/petch/card-entj.jpg' },
+                    ENTP: { head: 'assets/img/petch/head-entp.png', card: 'assets/img/petch/card-entp.jpg' },
+                    INFJ: { head: 'assets/img/petch/head-infj.png', card: 'assets/img/petch/card-infj.jpg' },
+                    INFP: { head: 'assets/img/petch/head-infp.png', card: 'assets/img/petch/card-infp.jpg' },
+                    ENFJ: { head: 'assets/img/petch/head-enfj.png', card: 'assets/img/petch/card-enfj.jpg' },
+                    ENFP: { head: 'assets/img/petch/head-enfp.png', card: 'assets/img/petch/card-enfp.jpg' },
+                    ISTJ: { head: 'assets/img/petch/head-istj.png', card: 'assets/img/petch/card-istj.jpg' },
+                    ISFJ: { head: 'assets/img/petch/head-isfj.png', card: 'assets/img/petch/card-isfj.jpg' },
+                    ESTJ: { head: 'assets/img/petch/head-estj.png', card: 'assets/img/petch/card-estj.jpg' },
+                    ESFJ: { head: 'assets/img/petch/head-esfj.png', card: 'assets/img/petch/card-esfj.jpg' },
+                    ISTP: { head: 'assets/img/petch/head-istp.png', card: 'assets/img/petch/card-istp.jpg' },
+                    ISFP: { head: 'assets/img/petch/head-isfp.png', card: 'assets/img/petch/card-isfp.jpg' },
+                    ESTP: { head: 'assets/img/petch/head-estp.png', card: 'assets/img/petch/card-estp.jpg' },
+                    ESFP: { head: 'assets/img/petch/head-esfp.png', card: 'assets/img/petch/card-esfp.jpg' }
+                },
+                // decorative pixel dogs: one at the end of the flow strip, one at the end of the stats row
+                pixels: { flow: 'assets/img/petch/pixel-westie.png', stats: 'assets/img/petch/pixel-golden.png' }
+            },
             facts: [
                 { label: { en: 'Role', zh: '职位' }, value: { en: 'Game Designer', zh: '游戏设计师' } },
-                { label: { en: 'Studio', zh: '公司' }, value: { en: 'Petch · Irvine, CA', zh: 'Petch · 加州' } },
+                { label: { en: 'Studio', zh: '公司' }, value: { en: 'Petch · Irvine, CA', zh: 'Petch · 加州尔湾' } },
                 { label: { en: 'When', zh: '时间' }, value: { en: 'Jul 2025 – Present', zh: '2025.7 – 至今' } },
                 { label: { en: 'Worked with', zh: '协作' }, value: { en: 'PMs · engineers · UI/UX', zh: '产品 · 工程 · UI/UX' } }
             ],
@@ -675,51 +657,39 @@ document.addEventListener('DOMContentLoaded', function() {
                 zh: '深度还是轻量：16 种性格原型足够撑起完整的 roguelike PvP，但宠物主人要的是轻量，所以构筑只留性格配对，深度交给消除式棋盘。'
             },
             outcome: {
-                en: 'In active development (Jul 2025 – present) — playtested by roughly 1,000 players to date, iterating on live feedback.',
-                zh: '开发进行中（2025.7 至今）——累计约 1000 名玩家参与测试，基于真实反馈持续迭代。'
+                en: 'In active development (Jul 2025 – present) — playtested by roughly 1,000 players in the first year, iterating on live feedback.',
+                zh: '开发进行中（2025.7 至今）——第一年约 1000 名玩家参与测试，基于真实反馈持续迭代。'
             },
             description: {
-                en: 'Petch is an AI-powered social platform for pets and pet lovers. We use AI chatbots, pet personality tests, and behavioral data to help pet owners better understand their pets, connect with like-minded owners, and unlock services across insurance, e-commerce, and beyond. By deepening the bond between humans and animals, Petch creates unique data and service value in the pet care ecosystem.\n\nAs the Game Designer (Pet Personality & Social Interaction), I build the interactive experiences that reflect pet personalities and foster owner engagement — playful, gamified systems that make discovering your pet\'s traits and forming community bonds fun and meaningful.\n\nThe pet economy is experiencing rapid growth, with the global pet industry market size having exceeded hundreds of billions of dollars. Petch was born as an innovative product in this context, focusing on "understanding pets" through artificial intelligence technology, filling the gap left by traditional pet social platforms that lack personalized interaction and data support.\n\nReflection: Working on Petch gave me valuable experience in designing gamification systems for social platforms. The challenge was to create engaging mechanics that would encourage user participation while maintaining the authenticity of pet-owner relationships. I learned how to balance entertainment value with meaningful social connections, and how AI can be used to enhance rather than replace genuine human-pet bonds.',
-                zh: 'Petch是一家基于人工智能技术的宠物社交平台，致力于打造一个连接宠物与宠物主人的智能互动社区。通过AI宠物性格测试、AI聊天机器人、宠物主人社群互动等核心功能，Petch帮助主人更深入地了解宠物行为与情绪，并基于数据推动宠物保险、电商、健康咨询等延伸服务的发展。\n\n作为游戏设计师（宠物性格与社交互动方向），我负责构建反映宠物性格并促进主人参与的互动体验——用有趣的游戏化系统，让发现宠物特质、建立社区纽带变得好玩且有意义。\n\n宠物经济正在高速增长，全球宠物行业市场规模已突破数千亿美元。Petch正是在此背景下诞生的创新型产品，聚焦于"懂宠物"的人工智能技术，填补传统宠物社交平台缺乏个性化互动与数据支持的空白。\n\n反思：在Petch的工作让我在为社交平台设计游戏化系统方面获得了宝贵经验。挑战在于创建引人入胜的机制，既能鼓励用户参与，又能保持宠物-主人关系的真实性。我学会了如何平衡娱乐价值与有意义的社交连接，以及如何使用AI来增强而不是取代真正的人宠纽带。'
+                en: 'Petch is an AI-powered social platform for pets and pet lovers. It uses AI chatbots, pet personality tests, and behavioral data to help owners better understand their pets, connect with like-minded owners, and reach services such as insurance and e-commerce.\n\nAs the Game Designer (Pet Personality & Social Interaction), I build the interactive experiences that reflect pet personalities and foster owner engagement — playful, gamified systems that make discovering your pet\'s traits and forming community bonds fun and meaningful.\n\nReflection: Working on Petch gave me valuable experience in designing gamification systems for social platforms. The challenge was to create engaging mechanics that would encourage user participation while maintaining the authenticity of pet-owner relationships. I learned how to balance entertainment value with meaningful social connections, and how AI can be used to enhance rather than replace genuine human-pet bonds.',
+                zh: 'Petch 是一个 AI 驱动的宠物社交平台。它用 AI 聊天机器人、宠物性格测试和行为数据，帮助主人更了解宠物、认识志同道合的主人，并接入保险、电商等服务。\n\n作为游戏设计师（宠物性格与社交互动方向），我负责构建反映宠物性格并促进主人参与的互动体验——用有趣的游戏化系统，让发现宠物特质、建立社区纽带变得好玩且有意义。\n\n反思：在Petch的工作让我在为社交平台设计游戏化系统方面获得了宝贵经验。挑战在于创建引人入胜的机制，既能鼓励用户参与，又能保持宠物-主人关系的真实性。我学会了如何平衡娱乐价值与有意义的社交连接，以及如何使用AI来增强而不是取代真正的人宠纽带。'
             },
             features: {
                 en: [
-                    'AI-powered pet personality analysis system',
-                    'Gamified pet personality testing flows and reward systems',
-                    'Social interaction layers with daily quests and pet compatibility',
-                    'AI pet dialogue assistant for medical consultation',
-                    'Pet owner social connections through personality matching',
-                    'Integration with pet insurance, e-commerce, and health services'
+                    '16 pet personality archetypes (MBTI-based systems)',
+                    'Roguelike social PvP mode with a 16-tile match-style mechanic',
+                    'Personality-driven builds and strategic trait pairing',
+                    'Prototypes in Unity, React Native and C#'
                 ],
                 zh: [
-                    'AI驱动的宠物性格分析系统',
-                    '游戏化的宠物性格测试流程和奖励系统',
-                    '带有每日任务和宠物兼容性的社交互动层',
-                    '用于医疗咨询的AI宠物对话助手',
-                    '通过性格匹配的宠物主人社交连接',
-                    '与宠物保险、电商和健康服务的整合'
+                    '16 种宠物性格原型（MBTI 性格系统）',
+                    'Roguelike 社交 PvP 模式，16 格消除式机制',
+                    '性格驱动的构筑与特质搭配策略',
+                    '用 Unity、React Native、C# 做原型'
                 ]
             },
             technologies: {
-                en: ['Unity', 'Godot', 'AI Chatbots', 'Behavioral Data Analysis', 'Mobile Game Mechanics', 'Social Platform Design'],
-                zh: ['Unity', 'Godot', 'AI聊天机器人', '行为数据分析', '移动游戏机制', '社交平台设计']
+                en: ['Unity', 'React Native', 'C#', 'Figma', 'Canvas'],
+                zh: ['Unity', 'React Native', 'C#', 'Figma', 'Canvas']
             },
             links: [
                 {
                     text: {
-                        en: 'Visit Petch Website',
-                        zh: '访问Petch网站'
+                        en: 'Petch website',
+                        zh: 'Petch 官网'
                     },
                     url: 'https://www.petchapp.com/',
                     icon: 'fas fa-external-link-alt'
-                },
-                {
-                    text: {
-                        en: 'Company Information',
-                        zh: '公司信息'
-                    },
-                    url: 'https://www.petchapp.com/',
-                    icon: 'fas fa-building'
                 }
             ]
         },
@@ -993,7 +963,39 @@ document.addEventListener('DOMContentLoaded', function() {
                 zh: '策略MMO，战斗AI，网易游戏'
             },
             image: 'assets/img/got-1.jpg',
-            gallery: ['assets/img/got-1.jpg', 'assets/img/got-2.jpg'],
+            gallery: ['assets/img/got-1.jpg', 'assets/img/got-2.jpg', 'assets/img/got-3.jpg'],
+            // Device: combat AI decision panel, built only from facts already on this page.
+            // Layer lines are phrases lifted from `challenge` / `designed`; a layer lists only the lines it has.
+            // The flow ends on the tuning step from `tradeoff` ("tuned it per encounter type" / "按遭遇战类型分别调参"),
+            // and the "why" block shows `tradeoff` itself (read at render time, not copied here).
+            device: {
+                type: 'combat',
+                win: 'combat_ai.exe',
+                layers: [
+                    {
+                        id: 'threat',
+                        name: { en: 'Threat evaluation', zh: '威胁评估' },
+                        lines: [
+                            { key: 'reads', text: { en: 'Reading threats', zh: '识别威胁' } },
+                            { key: 'decides', text: { en: 'Choosing targets', zh: '选择目标' } }
+                        ]
+                    },
+                    {
+                        id: 'pacing',
+                        name: { en: 'Pacing model', zh: '节奏模型' },
+                        lines: [
+                            { key: 'decides', text: { en: 'Pacing aggression', zh: '控制进攻节奏' } }
+                        ]
+                    }
+                ],
+                end: { en: 'Tuned per encounter type', zh: '按遭遇战类型分别调参' },
+                whyTitle: { en: 'Why a model, not scripts', zh: '为什么用模型而不是脚本' },
+                shots: ['assets/img/got-1.jpg', 'assets/img/got-2.jpg', 'assets/img/got-3.jpg'],
+                shotsNote: {
+                    en: 'Screenshots from the game. My work was the AI behind the fights, not the art.',
+                    zh: '游戏截图。我负责的是战斗背后的 AI，不是画面。'
+                }
+            },
             facts: [
                 { label: { en: 'Role', zh: '职位' }, value: { en: 'AI Designer', zh: 'AI 设计师' } },
                 { label: { en: 'Studio', zh: '公司' }, value: { en: 'NetEase Games · Hangzhou', zh: '网易游戏 · 杭州' } },
@@ -1027,51 +1029,33 @@ document.addEventListener('DOMContentLoaded', function() {
                 zh: '交付覆盖多种遭遇战类型的战斗 AI 行为与调校，并与项目负责人完成评审确认。'
             },
             description: {
-                en: 'Game of Thrones: Winter is Coming is a strategy MMO set in the Game of Thrones universe — players rule a house of Westeros, forge alliances, and fight for the Iron Throne. I joined the project at NetEase Games as an AI Designer, focused on making NPC and bot combat feel intentional.\n\nThe game combines city-building, resource management, and tactical combat in a persistent online world where thousands of players compete. Combat encounters range from PvE storyline fights to bot-backed PvP — each type needing its own AI behavior and pacing, which is where my work lived.',
-                zh: '《权力的游戏：凛冬将至》是权力的游戏宇宙中的策略 MMO——玩家统领维斯特洛的家族，结成联盟，争夺铁王座。我以 AI 设计师身份在网易游戏加入该项目，专注于让 NPC 与机器人的战斗"像有想法"。\n\n游戏在持续在线世界中结合了城市建设、资源管理与战术战斗，数千名玩家同场竞争。战斗遭遇从 PvE 剧情战到机器人参与的 PvP 各不相同——每种类型都需要专属的 AI 行为与节奏设计，这正是我的工作所在。'
+                en: 'Game of Thrones: Winter is Coming is a strategy MMO set in the Game of Thrones universe — players rule a house of Westeros, forge alliances, and fight for the Iron Throne. I joined the project at NetEase Games as an AI Designer, focused on making NPC and bot combat feel intentional.\n\nThe game combines city-building, resource management, and tactical combat in a persistent online world. Combat encounters range from PvE storyline fights to bot-backed PvP — each type needing its own AI behavior and pacing, which is where my work lived.',
+                zh: '《权力的游戏：凛冬将至》是权力的游戏宇宙中的策略 MMO——玩家统领维斯特洛的家族，结成联盟，争夺铁王座。我以 AI 设计师身份在网易游戏加入该项目，专注于让 NPC 与机器人的战斗"像有想法"。\n\n游戏在持续在线的世界里结合了城市建设、资源管理与战术战斗。战斗遭遇从 PvE 剧情战到机器人参与的 PvP 各不相同——每种类型都需要专属的 AI 行为与节奏设计，这正是我的工作所在。'
             },
             features: {
                 en: [
-                    'Authentic Game of Thrones universe with iconic characters and locations',
-                    'Strategic city-building and resource management gameplay',
-                    'Large-scale PvP alliance wars and political intrigue',
-                    'Legendary commander recruitment system with unique abilities',
-                    'Cross-server tournaments and competitive events',
-                    'Rich PvE storylines following the series narrative',
-                    'Real-time strategy combat with tactical depth',
-                    'Alliance system for diplomatic and military cooperation'
+                    'Combat AI decision-making: threat evaluation, target selection, combat pacing for NPCs and bots',
+                    'Behavior tuned across multiple encounter types, from PvE storyline fights to bot-backed PvP',
+                    'AI behaviors implemented in Unity with C#'
                 ],
                 zh: [
-                    '真实的权力的游戏宇宙，包含标志性角色和地点',
-                    '战略城市建设和资源管理游戏玩法',
-                    '大规模PvP联盟战争和政治阴谋',
-                    '具有独特能力的传奇指挥官招募系统',
-                    '跨服务器锦标赛和竞技活动',
-                    '遵循系列叙事的丰富PvE故事线',
-                    '具有战术深度的实时策略战斗',
-                    '用于外交和军事合作的联盟系统'
+                    '战斗 AI 决策：NPC 与机器人的威胁评估、目标选择、战斗节奏',
+                    '针对多种遭遇战类型调校行为，从 PvE 剧情战到机器人参与的 PvP',
+                    '用 Unity + C# 实现 AI 行为'
                 ]
             },
             technologies: {
-                en: ['Browser-based MMO Architecture', 'Real-time Strategy Systems', 'Multiplayer Networking', 'Database Management', 'Server Load Balancing', 'Cross-platform Compatibility', 'Social Systems'],
-                zh: ['基于浏览器的MMO架构', '实时策略系统', '多人网络', '数据库管理', '服务器负载均衡', '跨平台兼容性', '社交系统']
+                en: ['Unity', 'C#', 'Figma'],
+                zh: ['Unity', 'C#', 'Figma']
             },
             links: [
                 {
                     text: {
-                        en: 'Play Game of Thrones: Winter is Coming',
-                        zh: '游玩权力的游戏：凛冬将至'
+                        en: 'Game website',
+                        zh: '游戏官网'
                     },
                     url: 'https://got.gtarcade.com/#home',
                     icon: 'fas fa-gamepad'
-                },
-                {
-                    text: {
-                        en: 'Game Guide',
-                        zh: '游戏指南'
-                    },
-                    url: 'https://got.gtarcade.com/#home',
-                    icon: 'fas fa-book'
                 }
             ]
         },
@@ -1090,6 +1074,18 @@ document.addEventListener('DOMContentLoaded', function() {
             },
             image: 'assets/img/revelation.jpg',
             gallery: ['assets/img/revelation.jpg', 'assets/img/revelation-2.jpg'],
+            // Device: the narrative kit itself. One pixel "file" per `designed` item (title = t, note = d, read at
+            // render time); a file gets tool tags only for the `technologies` names its own note mentions.
+            device: {
+                type: 'scroll',
+                win: 'narrative_kit.txt',
+                kitTitle: { en: 'Narrative kit', zh: '叙事包' },
+                shots: ['assets/img/revelation.jpg', 'assets/img/revelation-2.jpg'],
+                shotsNote: {
+                    en: 'Screenshots from the game. My work was the narrative behind them.',
+                    zh: '游戏截图。我负责的是背后的叙事。'
+                }
+            },
             facts: [
                 { label: { en: 'Role', zh: '职位' }, value: { en: 'Game Narrative Designer', zh: '游戏叙事设计师' } },
                 { label: { en: 'Studio', zh: '公司' }, value: { en: 'NetEase Games · Hangzhou', zh: '网易游戏 · 杭州' } },
@@ -1115,10 +1111,6 @@ document.addEventListener('DOMContentLoaded', function() {
             outcome: {
                 en: 'Contributed narrative content during the mobile version\'s China launch window in early 2021.',
                 zh: '在手游版国服上线窗口期（2021 年初）参与叙事内容开发。'
-            },
-            features: {
-                en: ['Character kits and narrative arcs', 'Story aligned with abilities and worldbuilding'],
-                zh: ['角色叙事包与故事线', '剧情与技能、世界观对齐']
             },
             technologies: {
                 en: ['Excel', 'Twine', 'In-house scripting tools'],
@@ -1617,17 +1609,9 @@ document.addEventListener('DOMContentLoaded', function() {
         paintTv(win, entry, activeLang, withStatic);
     }
 
-    function renderTv(game, lang) {
-        const main = document.querySelector('.game-detail-main');
-        const left = document.querySelector('.game-detail-left');
-        if (!main) return;
-        main.querySelectorAll('.tv-window, .tv-how').forEach(node => node.remove());
+    // Builds the TV windows only; the layout switch (left column hidden, readme full width) is renderDevice's job
+    function renderTv(game, lang, main, info) {
         const tv = game.tv;
-        if (!tv || !tv.channels || !tv.channels.length) {
-            main.classList.remove('has-tv');
-            if (left) left.hidden = false;
-            return;
-        }
         if (tvState.gameId !== currentGameId) {
             tvState.gameId = currentGameId;
             tvState.ch = 0;
@@ -1635,8 +1619,6 @@ document.addEventListener('DOMContentLoaded', function() {
             tvState.open = {};
         }
         main.classList.add('has-tv');
-        if (left) left.hidden = true;
-        const info = main.querySelector('.game-detail-info');
         const win = tvEl('div', 'tv-window');
         win.setAttribute('data-win', tv.win || 'preview.exe');
         win.appendChild(buildTvSet(tv, lang));
@@ -1644,6 +1626,332 @@ document.addEventListener('DOMContentLoaded', function() {
         main.insertBefore(win, info);
         main.insertBefore(buildTvHow(tv, lang), info);
         paintTv(win, game, lang, false);
+    }
+
+    // ---- Devices: one full-width "what I built" window per entry, between the glance box and the readme.
+    // Shared path for every device kind: an entry with a device hides the left column (still image + gallery)
+    // and the readme goes full width in two columns (.has-device). Kinds:
+    //   tv     -> game.tv (Dramai, unchanged)
+    //   dex / combat / scroll -> game.device = { type, win, ...data }; DOM is generated from that data only.
+    // Runtime state (devState: selected dex tile / combat layer / screenshot) is NOT saved -- deliberate
+    // exemption, same as tvState: it is only this visit's viewing position. preferredLanguage stays the only
+    // persisted key. A language switch re-renders but keeps devState; a reload starts from the defaults.
+    // Every clickable is a <button type="button"> with aria-pressed and serializable ids in data-dev-act / data-dev-i;
+    // ONE delegated listener (devDispatch) looks the action up in DEV_ACTIONS. No per-button closures.
+    const DEV_TEXT = {
+        reads: { en: 'What it reads', zh: '它看什么' },
+        decides: { en: 'What it decides', zh: '它决定什么' },
+        layers: { en: 'Decision layers', zh: '决策层' },
+        shot: { en: 'screenshot', zh: '截图' }
+    };
+    const devState = { gameId: null, tile: 0, layer: 0, shot: 0 };
+
+    function devLang() {
+        return document.documentElement.lang === 'zh' ? 'zh' : 'en';
+    }
+
+    function devButton(className, act, index, text) {
+        return tvButton(className, { 'data-dev-act': act, 'data-dev-i': index, 'aria-pressed': 'false' }, text);
+    }
+
+    function devStats(stats, lang) {
+        const dl = tvEl('dl', 'tv-stats dev-stats');
+        stats.forEach(stat => { // facts already stated on the page, shown as-is
+            const cell = tvEl('div', 'tv-stat');
+            cell.appendChild(tvEl('dd', 'tv-stat-num', stat.value));
+            cell.appendChild(tvEl('dt', 'tv-stat-label', stat.label[lang]));
+            dl.appendChild(cell);
+        });
+        return dl;
+    }
+
+    // Shared screenshot strip: one big view + a row of thumbnails (no popup)
+    function devShots(shots, note, lang) {
+        const box = tvEl('div', 'dev-shots');
+        const view = tvEl('div', 'dev-shot-view');
+        view.appendChild(tvEl('img', 'dev-shot-img'));
+        box.appendChild(view);
+        const row = tvEl('div', 'dev-shot-row');
+        shots.forEach((src, i) => {
+            const thumb = devButton('dev-shot-thumb', 'shot', i);
+            thumb.setAttribute('aria-label', `${DEV_TEXT.shot[lang]} ${i + 1}/${shots.length}`);
+            const img = tvEl('img'); // two or three thumbnails: loaded up front
+            img.src = src;
+            img.alt = '';
+            thumb.appendChild(img);
+            thumb.appendChild(tvEl('span', 'tv-thumb-n', String(i + 1)));
+            row.appendChild(thumb);
+        });
+        box.appendChild(row);
+        if (note) box.appendChild(tvEl('p', 'dev-note', note[lang]));
+        return box;
+    }
+
+    function paintShots(win, shots, title, lang) {
+        const img = win.querySelector('.dev-shot-img');
+        if (!img) return;
+        const i = Math.min(devState.shot, shots.length - 1);
+        if (img.getAttribute('src') !== shots[i]) img.src = shots[i];
+        img.alt = `${title} · ${DEV_TEXT.shot[lang]} ${i + 1}/${shots.length}`;
+        win.querySelectorAll('.dev-shot-thumb').forEach(b => b.setAttribute('aria-pressed', String(Number(b.getAttribute('data-dev-i')) === i)));
+    }
+
+    function pressOnly(win, act, index) {
+        win.querySelectorAll(`[data-dev-act="${act}"]`).forEach(b => b.setAttribute('aria-pressed', String(Number(b.getAttribute('data-dev-i')) === index)));
+    }
+
+    // A purely decorative image (pixel dogs): empty alt, hidden from assistive tech
+    function devDecor(src, className) {
+        const img = tvEl('img', className);
+        img.src = src;
+        img.alt = '';
+        img.setAttribute('aria-hidden', 'true');
+        return img;
+    }
+
+    // -- dex (Petch): 4x4 grid of head icons + the chosen archetype's card + flow
+    function buildDex(device, lang) {
+        const body = tvEl('div', 'dev-body');
+        const top = tvEl('div', 'dex-top');
+        top.appendChild(devStats(device.stats, lang));
+        if (device.pixels && device.pixels.stats) top.appendChild(devDecor(device.pixels.stats, 'dex-pixel'));
+        body.appendChild(top);
+        const cols = tvEl('div', 'dev-cols dex-cols');
+        const grid = tvEl('div', 'dex-grid');
+        let n = 0;
+        device.groups.forEach(group => {
+            const row = tvEl('div', `dex-row is-${group.key}`);
+            row.appendChild(tvEl('span', 'dex-group', group.name[lang]));
+            const tiles = tvEl('div', 'dex-tiles');
+            group.codes.forEach(code => {
+                const tile = devButton('dex-tile', 'tile', n);
+                tile.setAttribute('data-dex-code', code);
+                const head = tvEl('img');
+                head.src = device.art[code].head;
+                head.alt = code; // the code is printed on the icon; alt gives it to screen readers
+                tile.appendChild(head);
+                tiles.appendChild(tile);
+                n++;
+            });
+            row.appendChild(tiles);
+            grid.appendChild(row);
+        });
+        cols.appendChild(grid);
+
+        const side = tvEl('div', 'dev-side');
+        const card = tvEl('div', 'dex-card');
+        const art = tvEl('img', 'dex-card-art');
+        art.decoding = 'async';
+        art.loading = devState.tile === 0 ? 'eager' : 'lazy'; // the default card is never lazy
+        card.appendChild(art);
+        card.appendChild(tvEl('span', 'dex-card-group'));
+        card.appendChild(tvEl('dl', 'dex-card-fields')); // rows appear only for fields filled in `cards`
+        card.appendChild(tvEl('p', 'dex-card-note', device.cardNote[lang]));
+        side.appendChild(card);
+        cols.appendChild(side);
+        body.appendChild(cols);
+
+        const strip = tvEl('div', 'dex-strip');
+        const flow = tvEl('ol', 'dev-flow');
+        device.flow.forEach(step => flow.appendChild(tvEl('li', 'dev-flow-step', step[lang])));
+        strip.appendChild(flow);
+        if (device.pixels && device.pixels.flow) strip.appendChild(devDecor(device.pixels.flow, 'dex-pixel'));
+        body.appendChild(strip);
+        return body;
+    }
+
+    function paintDex(win, device, lang) {
+        const flat = [];
+        device.groups.forEach(group => group.codes.forEach(code => flat.push({ code, group })));
+        const pick = flat[devState.tile] || flat[0];
+        pressOnly(win, 'tile', devState.tile);
+        const card = win.querySelector('.dex-card');
+        card.setAttribute('data-dex-code', pick.code);
+        const art = card.querySelector('.dex-card-art');
+        if (art.getAttribute('src') !== device.art[pick.code].card) art.src = device.art[pick.code].card;
+        art.alt = `${pick.code} · ${pick.group.name[lang]}`;
+        card.querySelector('.dex-card-group').textContent = pick.group.name[lang];
+        const filled = (device.cards && device.cards[pick.code]) || {};
+        const dl = card.querySelector('.dex-card-fields');
+        dl.innerHTML = '';
+        device.fields.filter(field => filled[field.key] && filled[field.key][lang]).forEach(field => {
+            const row = tvEl('div', 'dex-field');
+            row.setAttribute('data-field', field.key);
+            row.appendChild(tvEl('dt', null, field.label[lang]));
+            row.appendChild(tvEl('dd', null, filled[field.key][lang]));
+            dl.appendChild(row);
+        });
+        dl.hidden = !dl.children.length;
+    }
+
+    // -- combat (Game of Thrones): 2-layer flow + fixed tuning end block; detail + "why" block beside the screenshots
+    function buildCombat(device, lang, game) {
+        const body = tvEl('div', 'dev-body');
+        const flow = tvEl('ol', 'combat-flow');
+        flow.setAttribute('aria-label', DEV_TEXT.layers[lang]);
+        device.layers.forEach((layer, i) => {
+            const li = tvEl('li', 'combat-step');
+            const btn = devButton('combat-node', 'layer', i);
+            btn.appendChild(tvEl('span', 'tv-step-num', String(i + 1)));
+            btn.appendChild(tvEl('span', 'combat-node-name', layer.name[lang]));
+            li.appendChild(btn);
+            flow.appendChild(li);
+        });
+        const end = tvEl('li', 'combat-step is-end'); // not a button: the fixed last step
+        end.appendChild(tvEl('span', 'combat-end', device.end[lang]));
+        flow.appendChild(end);
+        body.appendChild(flow);
+
+        const cols = tvEl('div', 'dev-cols combat-cols');
+        const left = tvEl('div', 'dev-main');
+        // every layer's panel sits in the same grid cell, so the box keeps one height whichever layer is shown
+        const detail = tvEl('div', 'combat-detail');
+        detail.setAttribute('aria-live', 'polite');
+        device.layers.forEach((layer, i) => {
+            const panel = tvEl('div', 'combat-panel');
+            panel.setAttribute('data-dev-i', i);
+            panel.appendChild(tvEl('h4', 'dev-card-title', layer.name[lang]));
+            const dl = tvEl('dl', 'dev-pairs');
+            layer.lines.forEach(line => { // only the lines this layer has
+                const row = tvEl('div', 'dev-pair');
+                row.appendChild(tvEl('dt', null, DEV_TEXT[line.key][lang]));
+                row.appendChild(tvEl('dd', null, line.text[lang]));
+                dl.appendChild(row);
+            });
+            panel.appendChild(dl);
+            detail.appendChild(panel);
+        });
+        left.appendChild(detail);
+        if (game.tradeoff && game.tradeoff[lang]) {
+            const why = tvEl('div', 'combat-why');
+            why.appendChild(tvEl('h4', 'dev-card-title', device.whyTitle[lang]));
+            why.appendChild(tvEl('p', 'combat-why-text', game.tradeoff[lang]));
+            left.appendChild(why);
+        }
+        cols.appendChild(left);
+        cols.appendChild(devShots(device.shots, device.shotsNote, lang));
+        body.appendChild(cols);
+        return body;
+    }
+
+    function paintCombat(win, device, lang, game) {
+        const current = device.layers[devState.layer] ? devState.layer : 0;
+        pressOnly(win, 'layer', current);
+        win.querySelectorAll('.combat-panel').forEach(panel => {
+            const on = Number(panel.getAttribute('data-dev-i')) === current;
+            panel.classList.toggle('is-on', on);
+            panel.setAttribute('aria-hidden', String(!on));
+        });
+        paintShots(win, device.shots, game.title[lang], lang);
+    }
+
+    // -- scroll (Revelation): the narrative kit as pixel files on a scroll, screenshots beside it
+    function buildScroll(device, lang, game) {
+        const body = tvEl('div', 'dev-body');
+        const cols = tvEl('div', 'dev-cols');
+        const scroll = tvEl('div', 'scroll-paper');
+        scroll.appendChild(tvEl('h4', 'dev-label', device.kitTitle[lang]));
+        const files = tvEl('ul', 'kit-files');
+        const tools = (game.technologies && game.technologies[lang]) || [];
+        ((game.designed && game.designed[lang]) || []).forEach(item => {
+            const file = tvEl('li', 'kit-file');
+            file.appendChild(tvEl('strong', 'kit-file-title', item.t));
+            if (item.d) file.appendChild(tvEl('p', 'kit-file-note', item.d));
+            // tags only for tools this item's own note names
+            const used = tools.filter(tool => item.d && item.d.toLowerCase().includes(tool.toLowerCase()));
+            if (used.length) {
+                const tags = tvEl('span', 'kit-file-tags');
+                used.forEach(tool => tags.appendChild(tvEl('span', 'tv-tag is-tool', tool)));
+                file.appendChild(tags);
+            }
+            files.appendChild(file);
+        });
+        scroll.appendChild(files);
+        cols.appendChild(scroll);
+        cols.appendChild(devShots(device.shots, device.shotsNote, lang));
+        body.appendChild(cols);
+        return body;
+    }
+
+    function paintScroll(win, device, lang, game) {
+        paintShots(win, device.shots, game.title[lang], lang);
+    }
+
+    // Lookup tables: device type -> builder / painter; data-dev-act -> devState field
+    const DEVICES = {
+        dex: { build: buildDex, paint: paintDex },
+        combat: { build: buildCombat, paint: paintCombat },
+        scroll: { build: buildScroll, paint: paintScroll }
+    };
+    const DEV_ACTIONS = {
+        tile: { key: 'tile' },
+        layer: { key: 'layer' },
+        shot: { key: 'shot' }
+    };
+
+    function deviceKind(game) {
+        if (game.tv && game.tv.channels && game.tv.channels.length) return 'tv';
+        if (game.device && DEVICES[game.device.type]) return game.device.type;
+        return null;
+    }
+
+    function devDispatch(event) {
+        const win = event.currentTarget;
+        const target = event.target.closest('[data-dev-act]');
+        if (!target || !win.contains(target)) return;
+        const action = DEV_ACTIONS[target.getAttribute('data-dev-act')];
+        const entry = gameData[devState.gameId];
+        if (!action || !entry || !entry.device) return;
+        const index = Number(target.getAttribute('data-dev-i'));
+        if (!Number.isInteger(index)) return;
+        devState[action.key] = index;
+        DEVICES[entry.device.type].paint(win, entry.device, devLang(), entry);
+    }
+
+    // The one layout path for every device kind (tv included)
+    function renderDevice(game, lang) {
+        const main = document.querySelector('.game-detail-main');
+        const left = document.querySelector('.game-detail-left');
+        if (!main) return;
+        const info = main.querySelector('.game-detail-info');
+        main.querySelectorAll('.tv-window, .tv-how, .dev-window').forEach(node => node.remove());
+        const old = document.getElementById('section-figure');
+        if (old) old.remove();
+        main.classList.remove('has-tv');
+        const kind = deviceKind(game);
+        main.classList.toggle('has-device', !!kind);
+        if (left) left.hidden = !!kind;
+        if (!kind) return;
+        if (kind === 'tv') {
+            renderTv(game, lang, main, info);
+            return;
+        }
+        const device = game.device;
+        if (devState.gameId !== currentGameId) {
+            devState.gameId = currentGameId;
+            devState.tile = 0;
+            devState.layer = 0;
+            devState.shot = 0;
+        }
+        const win = tvEl('div', `dev-window is-${device.type}`);
+        win.setAttribute('data-win', device.win);
+        win.setAttribute('data-dev-type', device.type);
+        win.appendChild(DEVICES[device.type].build(device, lang, game));
+        win.addEventListener('click', devDispatch);
+        main.insertBefore(win, info);
+        DEVICES[device.type].paint(win, device, lang, game);
+
+        // the entry's own still moves into the readme, at the top of its second column (above "What I Designed"):
+        // measured at 1400px this leaves the two readme columns closer in height than above the fact tiles
+        if (device.figure && info) {
+            const fig = tvEl('div', 'game-info-section dev-figure');
+            fig.id = 'section-figure';
+            const img = tvEl('img');
+            img.src = device.figure;
+            img.alt = game.title[lang];
+            fig.appendChild(img);
+            info.insertBefore(fig, document.getElementById('section-features'));
+        }
     }
 
     // Function to load game details
@@ -1704,7 +2012,7 @@ document.addEventListener('DOMContentLoaded', function() {
         }
 
         renderGlance(game, lang);
-        renderTv(game, lang);
+        renderDevice(game, lang);
 
         // Optional case-study sections: only shown when the game provides them
         [
@@ -1725,7 +2033,9 @@ document.addEventListener('DOMContentLoaded', function() {
         // Items are either strings or { t: 'short title', d: 'short note' } pairs.
         const featuresList = document.getElementById('game-features');
         featuresList.innerHTML = '';
-        const designedItems = (game.designed && game.designed[lang]) || game.features[lang];
+        const designedItems = (game.designed && game.designed[lang]) || (game.features && game.features[lang]) || [];
+        const featuresSection = document.getElementById('section-features');
+        if (featuresSection) featuresSection.style.display = designedItems.length ? '' : 'none';
         designedItems.forEach(feature => {
             const li = document.createElement('li');
             if (typeof feature === 'object' && feature.t) {
@@ -1781,7 +2091,7 @@ document.addEventListener('DOMContentLoaded', function() {
         
         // Update gallery: only show images beyond the main preview
         const galleryContainer = document.getElementById('game-gallery');
-        const extraImages = game.tv ? [] : (game.gallery || []).filter(src => src !== game.image);
+        const extraImages = deviceKind(game) ? [] : (game.gallery || []).filter(src => src !== game.image);
         if (extraImages.length > 0) {
             galleryContainer.style.display = 'block';
             const galleryImages = galleryContainer.querySelector('.gallery-images');
